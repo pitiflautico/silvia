@@ -1,0 +1,122 @@
+a:4:{s:8:"template";s:6:"ashton";s:4:"mods";a:38:{i:0;b:0;s:19:"artale_custom_fonts";a:3:{i:0;a:5:{s:9:"font_name";s:14:"deriviaregular";s:8:"font_url";s:96:"https://themes.themegoods.com/ashton/wp-content/themes/ashton/fonts/derivia-regular-webfont.woff";s:13:"font_fallback";s:10:"sans-serif";s:11:"font_weight";i:400;s:10:"font_style";s:6:"normal";}i:1;a:5:{s:9:"font_name";s:29:"beyond_infinity_-_demoregular";s:8:"font_url";s:100:"https://themes.themegoods.com/ashton/wp-content/themes/ashton/fonts/beyond_infinity_400-webfont.woff";s:13:"font_fallback";s:10:"sans-serif";s:11:"font_weight";i:400;s:10:"font_style";s:6:"normal";}i:2;a:5:{s:9:"font_name";s:13:"steelfishbold";s:8:"font_url";s:93:"https://themes.themegoods.com/ashton/wp-content/themes/ashton/fonts/steelfish_bd-webfont.woff";s:13:"font_fallback";s:10:"sans-serif";s:11:"font_weight";i:400;s:10:"font_style";s:6:"normal";}}s:18:"nav_menu_locations";a:2:{s:12:"primary-menu";i:16;s:9:"side-menu";i:16;}s:18:"custom_css_post_id";i:981;s:19:"ashton_custom_fonts";a:0:{}s:22:"ashton_body_typography";a:9:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"500";s:9:"font-size";s:4:"15px";s:11:"line-height";s:3:"1.8";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:11:"font-backup";s:0:"";s:11:"font-weight";i:500;s:10:"font-style";s:6:"normal";}s:28:"ashton_blog_title_typography";a:7:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"700";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:11:"font-backup";s:0:"";s:11:"font-weight";i:700;s:10:"font-style";s:6:"normal";}s:21:"ashton_header_content";s:7:"content";s:29:"ashton_header_content_default";s:2:"28";s:36:"ashton_sticky_header_content_default";s:3:"890";s:23:"ashton_input_typography";a:9:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"500";s:9:"font-size";s:4:"15px";s:11:"line-height";s:3:"1.6";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:11:"font-backup";s:0:"";s:11:"font-weight";i:500;s:10:"font-style";s:6:"normal";}s:26:"ashton_input_border_radius";s:1:"5";s:24:"ashton_button_typography";a:9:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"600";s:9:"font-size";s:4:"15px";s:11:"line-height";s:3:"1.6";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:11:"font-backup";s:0:"";s:11:"font-weight";i:600;s:10:"font-style";s:6:"normal";}s:31:"ashton_blog_feat_content_height";s:3:"650";s:24:"ashton_blog_feat_content";b:1;s:33:"ashton_blog_feat_content_parallax";b:0;s:35:"ashton_single_blog_title_typography";a:9:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"700";s:9:"font-size";s:4:"45px";s:11:"line-height";s:3:"1.4";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:11:"font-backup";s:0:"";s:11:"font-weight";i:700;s:10:"font-style";s:6:"normal";}s:21:"ashton_footer_content";s:7:"content";s:29:"ashton_footer_content_default";s:3:"728";s:30:"ashton_blog_display_navigation";b:1;s:29:"ashton_blog_post_nav_bg_color";s:7:"#222222";s:41:"ashton_transparent_header_content_default";s:3:"949";s:23:"ashton_fullmenu_default";s:4:"2455";s:27:"ashton_button_border_radius";s:2:"25";s:17:"ashton_font_color";s:7:"#111111";s:23:"ashton_hover_link_color";s:7:"#666666";s:23:"ashton_input_font_color";s:7:"#111111";s:28:"ashton_lightbox_color_scheme";s:5:"white";s:26:"ashton_lightbox_thumbnails";s:12:"no_thumbnail";s:33:"ashton_shop_cat_filter_typography";a:10:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"500";s:9:"font-size";s:4:"14px";s:11:"line-height";s:3:"1.5";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:5:"color";s:7:"#111111";s:11:"font-backup";s:0:"";s:11:"font-weight";i:500;s:10:"font-style";s:6:"normal";}s:33:"ashton_shop_cat_filter_font_color";s:7:"#111111";s:26:"ashton_shop_tab_font_color";s:7:"#111111";s:28:"ashton_shop_tab_border_color";s:7:"#111111";s:30:"ashton_page_tagline_typography";a:9:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"500";s:9:"font-size";s:4:"14px";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:5:"color";s:7:"#111111";s:11:"font-backup";s:0:"";s:11:"font-weight";i:500;s:10:"font-style";s:6:"normal";}s:19:"ashton_shop_columns";s:1:"4";s:33:"ashton_page_header_padding_bottom";s:1:"0";s:33:"ashton_page_header_marging_bottom";s:2:"20";s:28:"ashton_page_title_typography";a:10:{s:11:"font-family";s:7:"Poppins";s:7:"variant";s:3:"700";s:9:"font-size";s:4:"52px";s:11:"line-height";s:3:"1.3";s:14:"letter-spacing";s:3:"0px";s:14:"text-transform";s:4:"none";s:5:"color";s:7:"#111111";s:11:"font-backup";s:0:"";s:11:"font-weight";i:700;s:10:"font-style";s:6:"normal";}}s:7:"options";a:20:{s:22:"woocommerce_demo_store";s:2:"no";s:29:"woocommerce_demo_store_notice";s:79:"This is a demo store for testing purposes &mdash; no orders shall be fulfilled.";s:29:"woocommerce_shop_page_display";s:0:"";s:36:"woocommerce_category_archive_display";s:0:"";s:35:"woocommerce_default_catalog_orderby";s:10:"menu_order";s:30:"woocommerce_single_image_width";s:3:"600";s:33:"woocommerce_thumbnail_image_width";s:3:"300";s:30:"woocommerce_thumbnail_cropping";s:6:"custom";s:43:"woocommerce_thumbnail_cropping_custom_width";s:1:"3";s:44:"woocommerce_thumbnail_cropping_custom_height";s:1:"4";s:34:"woocommerce_checkout_company_field";s:8:"optional";s:36:"woocommerce_checkout_address_2_field";s:8:"optional";s:32:"woocommerce_checkout_phone_field";s:8:"required";s:46:"woocommerce_checkout_highlight_required_fields";s:3:"yes";s:55:"woocommerce_checkout_terms_and_conditions_checkbox_text";s:44:"I have read and agree to the website [terms]";s:40:"woocommerce_checkout_privacy_policy_text";s:161:"Your personal data will be used to process your order, support your experience throughout this website, and for other purposes described in our [privacy_policy].";s:26:"wp_page_for_privacy_policy";s:1:"3";s:25:"woocommerce_terms_page_id";s:0:"";s:9:"site_icon";s:1:"5";s:23:"nav_menus_created_posts";a:0:{}}s:6:"wp_css";s:7266:"body.page-id-968 .mc4wp-form-fields input[type="submit"], body.page-id-968 .wpcf7-form .wpcf7-submit, body.page-id-3440 .mc4wp-form-fields input[type="submit"], body.page-id-3440 .wpcf7-form .wpcf7-submit, body.page-id-5928 .mc4wp-form-fields input[type="submit"], body.page-id-10815 .mc4wp-form-fields input[type="submit"], body.page-id-10815 .wpcf7-form .wpcf7-submit {
+	background: #FF9F43;
+	border-color: #FF9F43;
+}
+
+.mc4wp-form-fields input[type="submit"], body.page-id-1811 .wpcf7-form .wpcf7-submit {
+	background: #CA9C5E;
+	border-color: #CA9C5E;
+}
+
+body.page-id-2216 .wpcf7-form .wpcf7-submit {
+	background: #A51C30;
+	border-color: #A51C30
+}
+
+@media only screen and (min-width: 1140px) {
+body.page-id-2216 .elementor-2216 .elementor-element.elementor-element-2d8ddae {
+	width: 75%;
+}
+}
+
+body.page-id-1387 .mc4wp-form-fields input[type="submit"], body.page-id-1387 .wpcf7-form .wpcf7-submit {
+	background: #CA9C5E;
+	border-color: #CA9C5E;
+	color: #ffffff;
+}
+
+body.page-id-2479 .fullmenu-wrapper {
+	background: #000;
+}
+
+body.page-id-2479 .mc4wp-form-fields input[type="submit"], body.page-id-2479 .wpcf7-form .wpcf7-submit, body.page-id-5389 .mc4wp-form-fields input[type="submit"], body.page-id-5389 .wpcf7-form .wpcf7-submit {
+	background: #CA9C5E;
+	border-color: #CA9C5E;
+}
+
+body.page-id-3168 .mc4wp-form-fields input[type="submit"], body.page-id-3168 .wpcf7-form .wpcf7-submit {
+	background: #A51C30;
+	border-color: #A51C30;
+}
+
+.timeline-wrapper .timeline-entry .timeline-title .timeline-image img {
+	border-radius: 5px;
+}
+
+body.page-id-5352 .mc4wp-form-fields input[type="submit"], body.page-id-5352 .wpcf7-form .wpcf7-submit {
+	background: #BC8664;
+	border-color: #BC8664;
+	color: #ffffff;
+}
+
+body.page-id-5993 .wpcf7-form .wpcf7-submit {
+	background: #005153;
+	border-color: #005153;
+	color: #ffffff;
+}
+
+body.page.page-id-968 .mc4wp-form input, body.page.page-id-968 .wpcf7 input, body.page.page-id-968 .wpcf7 textarea, body.page.page-id-968 .wpcf7 select, body.page.page-id-968 .mobile-main-nav li a, body.page.page-id-968 #side-sub-menu li a {
+	font-family: "Inter" !important;
+}
+
+body.page.page-id-1387 .mc4wp-form input, body.page.page-id-1387 .wpcf7 input, body.page.page-id-1387 .wpcf7 textarea, body.page.page-id-1387 .wpcf7 select, body.page.page-id-1387 .mobile-main-nav li a, body.page.page-id-1387 #side-sub-menu li a {
+	font-family: "DM Sans" !important;
+}
+
+body.page.page-id-1811 .mc4wp-form input, body.page.page-id-1811 .wpcf7 input, body.page.page-id-1811 .wpcf7 textarea, body.page.page-id-1811 .wpcf7 select, body.page.page-id-1811 .mobile-main-nav li a, body.page.page-id-1811 #side-sub-menu li a {
+	font-family: "Cabin" !important;
+}
+
+body.page.page-id-2216 .mc4wp-form input, body.page.page-id-2216 .wpcf7 input, body.page.page-id-2216 .wpcf7 textarea, body.page.page-id-2216 .wpcf7 select, body.page.page-id-2216 #footer-wrapper *:not(i) , body.page.page-id-2216 .mobile-main-nav li a, body.page.page-id-2216 #side-sub-menu li a{
+	font-family: "Manrope" !important;
+}
+
+body.page.page-id-2479 .mc4wp-form input, body.page.page-id-2479 .wpcf7 input, body.page.page-id-2479 .wpcf7 textarea, body.page.page-id-2479 .wpcf7 select, body.page.page-id-2479 #footer-wrapper *:not(i), body.page.page-id-10970 #footer-wrapper *:not(i), body.page.page-id-2479 .mobile-main-nav li a, body.page.page-id-2479 #side-sub-menu li a {
+	font-family: "Barlow" !important;
+}
+
+body.page.page-id-3064 .fullmenu-wrapper *, body.page.page-id-3064 #footer-wrapper *:not(i) {
+	font-family: "Montserrat" !important;
+}
+
+body.page.page-id-3168 .mc4wp-form input, body.page.page-id-3168 .wpcf7 input, body.page.page-id-3168 .wpcf7 textarea, body.page.page-id-3168 .wpcf7 select, body.page.page-id-3168 #footer-wrapper *:not(i), body.page.page-id-3168 .mobile-main-nav li a, body.page.page-id-3168 #side-sub-menu li a {
+	font-family: "Roboto" !important;
+}
+
+body.page.page-id-3517 .fullmenu-wrapper *, body.page.page-id-3517 #footer-wrapper *:not(i), body.page.page-id-3517 .main-menu-wrapper .elementor-icon-list-text, body.page.page-id-3517 .mobile-main-nav li a, body.page.page-id-3517 #side-sub-menu li a {
+	font-family: "Manrope" !important;
+}
+
+
+body.page.page-id-5352 .mc4wp-form input, body.page.page-id-5352 .wpcf7 input, body.page.page-id-5352 .wpcf7 textarea, body.page.page-id-5352 .wpcf7 select, body.page.page-id-5352 #footer-wrapper *:not(i) , body.page.page-id-5352 .mobile-main-nav li a, body.page.page-id-5352 #side-sub-menu li a{
+	font-family: "DM Sans" !important;
+}
+
+body.page.page-id-5389 .mc4wp-form input, body.page.page-id-5389 .wpcf7 input, body.page.page-id-5389 .wpcf7 textarea, body.page.page-id-5389 .wpcf7 select, body.page.page-id-5389 #footer-wrapper *:not(i) , body.page.page-id-5389 .mobile-main-nav li a, body.page.page-id-5389 #side-sub-menu li a, body.page.page-id-3699 .mobile-main-nav li a, body.page.page-id-3699 #side-sub-menu li a, body.page.page-id-10937 .mobile-main-nav li a, body.page.page-id-10937 #side-sub-menu li a, body.page.page-id-5898 .mobile-main-nav li a, body.page.page-id-5898 #side-sub-menu li a {
+	font-family: "Cabin" !important;
+}
+
+body.page.page-id-3585 .mc4wp-form input, body.page.page-id-3585 .wpcf7 input, body.page.page-id-3585 .wpcf7 textarea, body.page.page-id-3585 .wpcf7 select, body.page.page-id-3585 #footer-wrapper *:not(i), body.page.page-id-11049 #footer-wrapper *:not(i), body.page.page-id-3585 .mobile-main-nav li a, body.page.page-id-3585 #side-sub-menu li a, body.page.page-id-5456 .mobile-main-nav li a, body.page.page-id-5456 #side-sub-menu li a, body.page.page-id-10879 .mobile-main-nav li a, body.page.page-id-10879 #side-sub-menu li a {
+	font-family: "DM Sans" !important;
+}
+
+body.page.page-id-5993 .mc4wp-form input, body.page.page-id-5993 .wpcf7 input, body.page.page-id-5993 .wpcf7 textarea, body.page.page-id-5993 .wpcf7 select, body.page.page-id-5993 #footer-wrapper *:not(i) , body.page.page-id-5993 .mobile-main-nav li a, body.page.page-id-5993 #side-sub-menu li a{
+	font-family: "Roboto" !important;
+}
+
+
+body.page.page-id-2730 .mc4wp-form input, body.page.page-id-2730 .wpcf7 input, body.page.page-id-2730 .wpcf7 textarea, body.page.page-id-2730 .wpcf7 select, body.page.page-id-2730 #footer-wrapper *:not(i), body.page.page-id-2730 #footer-wrapper *:not(i), body.page.page-id-2730 .mobile-main-nav li a, body.page.page-id-2730 #side-sub-menu li a, body.page.page-id-11049 .mobile-main-nav li a, body.page.page-id-11049 #side-sub-menu li a, body.page.page-id-5198 .mobile-main-nav li a, body.page.page-id-5198 #side-sub-menu li a, body.page.page-id-5974 .mobile-main-nav li a, body.page.page-id-5974 #side-sub-menu li a {
+	font-family: "Kumbh Sans" !important;
+}
+
+.woocommerce div.product div.images img, .woocommerce ul.products li.product a img, .woocommerce-page ul.products li.product a img {
+	border-radius: 5px;
+}
+
+body.page.page-id-3440 .mobile-main-nav li a, body.page.page-id-3440 #side-sub-menu li a, body.page.page-id-10815 .mobile-main-nav li a, body.page.page-id-10815 #side-sub-menu li a, body.page.page-id-5928 .mobile-main-nav li a, body.page.page-id-5928 #side-sub-menu li a {
+	font-family: "Space Grotesk" !important;
+}
+
+body.page.page-id-11008 .mobile-main-nav li a, body.page.page-id-11008 #side-sub-menu li a {
+	font-family: "Epilogue" !important;
+}";}

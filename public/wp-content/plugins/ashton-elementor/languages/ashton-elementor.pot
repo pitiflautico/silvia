@@ -1,0 +1,4275 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-05-08 15:01+0700\n"
+"PO-Revision-Date: 2017-01-29 17:09+0700\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: __;gettext;gettext_noop;_e;_n;esc_html__;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: ashton-elementor.php:92
+msgid "Add New Header"
+msgstr ""
+
+#: ashton-elementor.php:93
+msgid "Edit Header"
+msgstr ""
+
+#: ashton-elementor.php:94
+msgid "New Header"
+msgstr ""
+
+#: ashton-elementor.php:95
+msgid "View Header"
+msgstr ""
+
+#: ashton-elementor.php:96
+msgid "Search Header"
+msgstr ""
+
+#: ashton-elementor.php:97
+msgid "No Header found"
+msgstr ""
+
+#: ashton-elementor.php:98
+msgid "No Header found in Trash"
+msgstr ""
+
+#: ashton-elementor.php:134
+msgid "Add New Footer"
+msgstr ""
+
+#: ashton-elementor.php:135
+msgid "Edit Footer"
+msgstr ""
+
+#: ashton-elementor.php:136
+msgid "New Footer"
+msgstr ""
+
+#: ashton-elementor.php:137
+msgid "View Footer"
+msgstr ""
+
+#: ashton-elementor.php:138
+msgid "Search Footer"
+msgstr ""
+
+#: ashton-elementor.php:139
+msgid "No Footer found"
+msgstr ""
+
+#: ashton-elementor.php:140
+msgid "No Footer found in Trash"
+msgstr ""
+
+#: ashton-elementor.php:171
+msgid "Add New Mega Menu"
+msgstr ""
+
+#: ashton-elementor.php:172
+msgid "Edit Mega Menu"
+msgstr ""
+
+#: ashton-elementor.php:173
+msgid "New Mega Menu"
+msgstr ""
+
+#: ashton-elementor.php:174
+msgid "View Mega Menu"
+msgstr ""
+
+#: ashton-elementor.php:175
+msgid "Search Mega Menu"
+msgstr ""
+
+#: ashton-elementor.php:176
+msgid "No Mega Menu found"
+msgstr ""
+
+#: ashton-elementor.php:177 ashton-elementor.php:213
+msgid "No Mega Menu found in Trash"
+msgstr ""
+
+#: ashton-elementor.php:207
+msgid "Add New Fullscreen Menu"
+msgstr ""
+
+#: ashton-elementor.php:208
+msgid "Edit Fullscreen Menu"
+msgstr ""
+
+#: ashton-elementor.php:209
+msgid "New Fullscreen Menu"
+msgstr ""
+
+#: ashton-elementor.php:210
+msgid "View Fullscreen Menu"
+msgstr ""
+
+#: ashton-elementor.php:211
+msgid "Search Fullscreen Menu"
+msgstr ""
+
+#: ashton-elementor.php:212
+msgid "No Fullscreen Menu found"
+msgstr ""
+
+#: ashton-elementor.php:245
+msgid "Add New Gallery"
+msgstr ""
+
+#: ashton-elementor.php:246
+msgid "Edit Gallery"
+msgstr ""
+
+#: ashton-elementor.php:247
+msgid "New Gallery"
+msgstr ""
+
+#: ashton-elementor.php:248
+msgid "View Gallery"
+msgstr ""
+
+#: ashton-elementor.php:249
+msgid "Search Gallery"
+msgstr ""
+
+#: ashton-elementor.php:250
+msgid "No Gallery found"
+msgstr ""
+
+#: ashton-elementor.php:251
+msgid "No Gallery found in Trash"
+msgstr ""
+
+#: ashton-elementor.php:273
+msgid "Search Gallery Categories"
+msgstr ""
+
+#: ashton-elementor.php:274
+msgid "All Gallery Categories"
+msgstr ""
+
+#: ashton-elementor.php:275
+msgid "Parent Gallery Category"
+msgstr ""
+
+#: ashton-elementor.php:276
+msgid "Parent Gallery Category:"
+msgstr ""
+
+#: ashton-elementor.php:277
+msgid "Edit Gallery Category"
+msgstr ""
+
+#: ashton-elementor.php:278
+msgid "Update Gallery Category"
+msgstr ""
+
+#: ashton-elementor.php:279
+msgid "Add New Gallery Category"
+msgstr ""
+
+#: ashton-elementor.php:280
+msgid "New Gallery Category Name"
+msgstr ""
+
+#: ashton-elementor.php:293
+msgid "Add New Portfolio"
+msgstr ""
+
+#: ashton-elementor.php:294
+msgid "Edit Portfolio"
+msgstr ""
+
+#: ashton-elementor.php:295
+msgid "New Portfolio"
+msgstr ""
+
+#: ashton-elementor.php:296
+msgid "View Portfolio"
+msgstr ""
+
+#: ashton-elementor.php:297
+msgid "Search Portfolios"
+msgstr ""
+
+#: ashton-elementor.php:298
+msgid "No Portfolio found"
+msgstr ""
+
+#: ashton-elementor.php:299
+msgid "No Portfolio found in Trash"
+msgstr ""
+
+#: ashton-elementor.php:322
+msgid "Search Portfolio Categories"
+msgstr ""
+
+#: ashton-elementor.php:323
+msgid "All Portfolio Categories"
+msgstr ""
+
+#: ashton-elementor.php:324
+msgid "Parent Portfolio Category"
+msgstr ""
+
+#: ashton-elementor.php:325
+msgid "Parent Portfolio Category:"
+msgstr ""
+
+#: ashton-elementor.php:326
+msgid "Edit Portfolio Category"
+msgstr ""
+
+#: ashton-elementor.php:327
+msgid "Update Portfolio Category"
+msgstr ""
+
+#: ashton-elementor.php:328
+msgid "Add New Portfolio Category"
+msgstr ""
+
+#: ashton-elementor.php:329
+msgid "New Portfolio Category Name"
+msgstr ""
+
+#: ashton-elementor.php:417
+msgid "Items (default 3)"
+msgstr ""
+
+#: ashton-elementor.php:419 ashton-elementor.php:678
+msgid "Display Thumbnails"
+msgstr ""
+
+#: ashton-elementor.php:500
+msgid "Flickr ID"
+msgstr ""
+
+#: ashton-elementor.php:500
+msgid "Find your Flickr ID here"
+msgstr ""
+
+#: ashton-elementor.php:502 ashton-elementor.php:589 post-fields.php:249
+#: widgets/album-grid.php:125 widgets/album-grid.php:263
+#: widgets/animated-text.php:111 widgets/animated-text.php:281
+#: widgets/background-list.php:126 widgets/background-list.php:240
+#: widgets/blog-carousel.php:377 widgets/blog-posts.php:356
+#: widgets/course-grid.php:193 widgets/course-grid.php:364
+#: widgets/distortion-grid.php:131 widgets/distortion-grid.php:211
+#: widgets/food-menu.php:125 widgets/food-menu.php:207
+#: widgets/gallery-animated.php:156 widgets/gallery-fullscreen.php:157
+#: widgets/gallery-fullscreen.php:250 widgets/gallery-fullscreen.php:347
+#: widgets/gallery-grid.php:156 widgets/gallery-grid.php:296
+#: widgets/gallery-horizontal.php:157 widgets/gallery-justified.php:156
+#: widgets/gallery-justified.php:291 widgets/gallery-masonry.php:156
+#: widgets/gallery-masonry.php:282 widgets/gallery-preview.php:157
+#: widgets/gallery-preview.php:250 widgets/gallery-preview.php:263
+#: widgets/gallery-proofing.php:128 widgets/gallery-proofing.php:260
+#: widgets/horizontal-timeline.php:145 widgets/horizontal-timeline.php:207
+#: widgets/marquee-menu-effect.php:126 widgets/marquee-menu-effect.php:161
+#: widgets/mouse-driven-vertical-carousel.php:142
+#: widgets/mouse-driven-vertical-carousel.php:304 widgets/music-player.php:134
+#: widgets/music-player.php:223 widgets/portfolio-3d-overlay.php:125
+#: widgets/portfolio-3d-overlay.php:328 widgets/portfolio-carousel.php:126
+#: widgets/portfolio-carousel.php:303 widgets/portfolio-classic.php:125
+#: widgets/portfolio-classic.php:319 widgets/portfolio-contain.php:125
+#: widgets/portfolio-contain.php:320 widgets/portfolio-coverflow.php:125
+#: widgets/portfolio-coverflow.php:230 widgets/portfolio-grid-overlay.php:125
+#: widgets/portfolio-grid-overlay.php:319 widgets/portfolio-grid.php:125
+#: widgets/portfolio-grid.php:319 widgets/portfolio-masonry-grid.php:125
+#: widgets/portfolio-masonry-grid.php:268 widgets/portfolio-masonry.php:125
+#: widgets/portfolio-masonry.php:291
+#: widgets/portfolio-timeline-vertical.php:133
+#: widgets/portfolio-timeline-vertical.php:266
+#: widgets/portfolio-timeline.php:153 widgets/portfolio-timeline.php:246
+#: widgets/pricing-table.php:117 widgets/pricing-table.php:366
+#: widgets/service-carousel.php:126 widgets/service-carousel.php:324
+#: widgets/service-grid.php:133 widgets/service-grid.php:327
+#: widgets/slider-animated-frame.php:126 widgets/slider-animated-frame.php:186
+#: widgets/slider-animated.php:126 widgets/slider-animated.php:199
+#: widgets/slider-clip-path.php:126 widgets/slider-clip-path.php:173
+#: widgets/slider-diagonal.php:139 widgets/slider-diagonal.php:251
+#: widgets/slider-fade-up.php:126 widgets/slider-fade-up.php:318
+#: widgets/slider-flip.php:126 widgets/slider-flip.php:242
+#: widgets/slider-glitch-slideshow.php:126
+#: widgets/slider-glitch-slideshow.php:223 widgets/slider-horizontal.php:126
+#: widgets/slider-horizontal.php:371 widgets/slider-image-carousel.php:126
+#: widgets/slider-image-carousel.php:242 widgets/slider-motion-reveal.php:126
+#: widgets/slider-motion-reveal.php:239 widgets/slider-multi-layouts.php:156
+#: widgets/slider-multi-layouts.php:295 widgets/slider-parallax.php:126
+#: widgets/slider-parallax.php:272 widgets/slider-popout.php:126
+#: widgets/slider-popout.php:177 widgets/slider-property-clip.php:193
+#: widgets/slider-property-clip.php:195 widgets/slider-property-clip.php:222
+#: widgets/slider-room.php:126 widgets/slider-room.php:189
+#: widgets/slider-slice.php:126 widgets/slider-slice.php:227
+#: widgets/slider-split-carousel.php:126 widgets/slider-split-carousel.php:237
+#: widgets/slider-split-slick.php:126
+#: widgets/slider-synchronized-carousel.php:126
+#: widgets/slider-synchronized-carousel.php:224
+#: widgets/slider-transitions.php:134 widgets/slider-transitions.php:197
+#: widgets/slider-velo.php:126 widgets/slider-velo.php:226
+#: widgets/slider-vertical-parallax.php:126
+#: widgets/slider-vertical-parallax.php:181 widgets/slider-zoom.php:126
+#: widgets/slider-zoom.php:243 widgets/team-carousel.php:324
+#: widgets/testimonial-card.php:126 widgets/timeline.php:123
+#: widgets/timeline.php:220 widgets/video-grid.php:133
+#: widgets/video-grid.php:270 widgets/woocommerce-grid.php:196
+#: widgets/woocommerce-grid.php:228
+msgid "Title"
+msgstr ""
+
+#: ashton-elementor.php:504 ashton-elementor.php:591
+msgid "Items (default 9)"
+msgstr ""
+
+#: ashton-elementor.php:569
+msgid "Error: Please check if you enter Instagram username in Theme Setting > Social Profiles"
+msgstr ""
+
+#: ashton-elementor.php:663 widgets/woocommerce-grid.php:204
+msgid "Category"
+msgstr ""
+
+#: ashton-elementor.php:676
+msgid "Items (default 5)"
+msgstr ""
+
+#: extensions.php:47
+msgid "Image Animation"
+msgstr ""
+
+#: extensions.php:55
+msgid "Animation Effect"
+msgstr ""
+
+#: extensions.php:56
+msgid "Add animation effect to image when scrolling"
+msgstr ""
+
+#: extensions.php:58 extensions.php:118 extensions.php:166 extensions.php:212
+#: extensions.php:226 extensions.php:264 extensions.php:312 extensions.php:640
+#: extensions.php:1082 extensions.php:1119 extensions.php:1215
+#: widgets/album-grid.php:205 widgets/album-grid.php:217
+#: widgets/album-grid.php:229 widgets/blog-carousel.php:166
+#: widgets/blog-carousel.php:178 widgets/blog-carousel.php:190
+#: widgets/blog-carousel.php:234 widgets/blog-carousel.php:274
+#: widgets/blog-carousel.php:305 widgets/blog-posts.php:192
+#: widgets/blog-posts.php:204 widgets/blog-posts.php:216
+#: widgets/blog-posts.php:228 widgets/blog-posts.php:240
+#: widgets/blog-posts.php:307 widgets/course-grid.php:242
+#: widgets/course-grid.php:254 widgets/course-grid.php:266
+#: widgets/course-grid.php:305 widgets/course-grid.php:317
+#: widgets/course-grid.php:329 widgets/course-grid.php:341
+#: widgets/course-grid.php:353 widgets/food-menu.php:196
+#: widgets/gallery-fullscreen.php:171 widgets/gallery-grid.php:188
+#: widgets/gallery-grid.php:271 widgets/gallery-grid.php:283
+#: widgets/gallery-horizontal.php:238 widgets/gallery-horizontal.php:269
+#: widgets/gallery-horizontal.php:300 widgets/gallery-horizontal.php:312
+#: widgets/gallery-horizontal.php:324 widgets/gallery-horizontal.php:336
+#: widgets/gallery-justified.php:242 widgets/gallery-justified.php:254
+#: widgets/gallery-justified.php:266 widgets/gallery-justified.php:278
+#: widgets/gallery-masonry.php:188 widgets/gallery-masonry.php:257
+#: widgets/gallery-masonry.php:269 widgets/gallery-preview.php:194
+#: widgets/gallery-preview.php:371 widgets/gallery-preview.php:383
+#: widgets/gallery-proofing.php:166 widgets/gallery-proofing.php:235
+#: widgets/gallery-proofing.php:247 widgets/portfolio-3d-overlay.php:165
+#: widgets/portfolio-3d-overlay.php:214 widgets/portfolio-carousel.php:223
+#: widgets/portfolio-carousel.php:254 widgets/portfolio-classic.php:165
+#: widgets/portfolio-classic.php:214 widgets/portfolio-contain.php:165
+#: widgets/portfolio-contain.php:214 widgets/portfolio-grid-overlay.php:165
+#: widgets/portfolio-grid-overlay.php:214 widgets/portfolio-grid.php:165
+#: widgets/portfolio-grid.php:214 widgets/portfolio-masonry-grid.php:174
+#: widgets/portfolio-masonry.php:183
+#: widgets/portfolio-timeline-vertical.php:205 widgets/pricing-table.php:171
+#: widgets/pricing-table.php:217 widgets/search-form.php:211
+#: widgets/search.php:222 widgets/service-carousel.php:244
+#: widgets/service-carousel.php:275 widgets/service-grid.php:187
+#: widgets/slider-horizontal.php:247 widgets/slider-horizontal.php:293
+#: widgets/slider-horizontal.php:324 widgets/slider-horizontal.php:336
+#: widgets/slider-horizontal.php:348 widgets/slider-parallax.php:206
+#: widgets/slider-parallax.php:237 widgets/slider-parallax.php:249
+#: widgets/slider-split-carousel.php:217 widgets/slider-velo.php:178
+#: widgets/slider-zoom.php:220 widgets/slider-zoom.php:232
+#: widgets/team-carousel.php:244 widgets/team-carousel.php:275
+#: widgets/team-grid.php:195 widgets/testimonial-card.php:170
+#: widgets/testimonial-card.php:201 widgets/testimonial-slider.php:170
+#: widgets/video-grid.php:195 widgets/video-grid.php:207
+#: widgets/woocommerce-grid.php:217
+msgid "Yes"
+msgstr ""
+
+#: extensions.php:59 extensions.php:119 extensions.php:167 extensions.php:213
+#: extensions.php:227 extensions.php:265 extensions.php:313 extensions.php:641
+#: extensions.php:1083 extensions.php:1120 extensions.php:1216
+#: widgets/album-grid.php:206 widgets/album-grid.php:218
+#: widgets/album-grid.php:230 widgets/blog-carousel.php:167
+#: widgets/blog-carousel.php:179 widgets/blog-carousel.php:191
+#: widgets/blog-carousel.php:235 widgets/blog-carousel.php:275
+#: widgets/blog-carousel.php:306 widgets/blog-posts.php:193
+#: widgets/blog-posts.php:205 widgets/blog-posts.php:217
+#: widgets/blog-posts.php:229 widgets/blog-posts.php:241
+#: widgets/blog-posts.php:308 widgets/course-grid.php:243
+#: widgets/course-grid.php:255 widgets/course-grid.php:267
+#: widgets/course-grid.php:306 widgets/course-grid.php:318
+#: widgets/course-grid.php:330 widgets/course-grid.php:342
+#: widgets/course-grid.php:354 widgets/food-menu.php:197
+#: widgets/gallery-fullscreen.php:172 widgets/gallery-grid.php:189
+#: widgets/gallery-grid.php:272 widgets/gallery-grid.php:284
+#: widgets/gallery-horizontal.php:239 widgets/gallery-horizontal.php:270
+#: widgets/gallery-horizontal.php:301 widgets/gallery-horizontal.php:313
+#: widgets/gallery-horizontal.php:325 widgets/gallery-horizontal.php:337
+#: widgets/gallery-justified.php:243 widgets/gallery-justified.php:255
+#: widgets/gallery-justified.php:267 widgets/gallery-justified.php:279
+#: widgets/gallery-masonry.php:189 widgets/gallery-masonry.php:258
+#: widgets/gallery-masonry.php:270 widgets/gallery-preview.php:195
+#: widgets/gallery-preview.php:372 widgets/gallery-preview.php:384
+#: widgets/gallery-proofing.php:167 widgets/gallery-proofing.php:236
+#: widgets/gallery-proofing.php:248 widgets/portfolio-3d-overlay.php:166
+#: widgets/portfolio-3d-overlay.php:215 widgets/portfolio-carousel.php:224
+#: widgets/portfolio-carousel.php:255 widgets/portfolio-classic.php:166
+#: widgets/portfolio-classic.php:215 widgets/portfolio-contain.php:166
+#: widgets/portfolio-contain.php:215 widgets/portfolio-grid-overlay.php:166
+#: widgets/portfolio-grid-overlay.php:215 widgets/portfolio-grid.php:166
+#: widgets/portfolio-grid.php:215 widgets/portfolio-masonry-grid.php:175
+#: widgets/portfolio-masonry.php:184
+#: widgets/portfolio-timeline-vertical.php:206 widgets/pricing-table.php:172
+#: widgets/pricing-table.php:218 widgets/search-form.php:212
+#: widgets/search.php:223 widgets/service-carousel.php:245
+#: widgets/service-carousel.php:276 widgets/service-grid.php:188
+#: widgets/slider-horizontal.php:248 widgets/slider-horizontal.php:294
+#: widgets/slider-horizontal.php:325 widgets/slider-horizontal.php:337
+#: widgets/slider-horizontal.php:349 widgets/slider-parallax.php:207
+#: widgets/slider-parallax.php:238 widgets/slider-parallax.php:250
+#: widgets/slider-split-carousel.php:218 widgets/slider-velo.php:179
+#: widgets/slider-zoom.php:221 widgets/slider-zoom.php:233
+#: widgets/team-carousel.php:245 widgets/team-carousel.php:276
+#: widgets/team-grid.php:196 widgets/testimonial-card.php:171
+#: widgets/testimonial-card.php:202 widgets/testimonial-slider.php:171
+#: widgets/video-grid.php:196 widgets/video-grid.php:208
+#: widgets/woocommerce-grid.php:218
+msgid "No"
+msgstr ""
+
+#: extensions.php:69
+msgid "Effect"
+msgstr ""
+
+#: extensions.php:73
+msgid "Slide Down"
+msgstr ""
+
+#: extensions.php:74 widgets/gallery-grid.php:310
+#: widgets/gallery-justified.php:305 widgets/gallery-masonry.php:296
+#: widgets/gallery-proofing.php:274 widgets/portfolio-3d-overlay.php:301
+#: widgets/portfolio-classic.php:292 widgets/portfolio-contain.php:293
+#: widgets/portfolio-grid-overlay.php:292 widgets/portfolio-grid.php:292
+#: widgets/portfolio-masonry.php:264 widgets/pricing-table.php:230
+#: widgets/service-grid.php:255 widgets/video-grid.php:243
+msgid "Slide Up"
+msgstr ""
+
+#: extensions.php:75 widgets/animated-text.php:244
+msgid "Zoom In"
+msgstr ""
+
+#: extensions.php:76 widgets/animated-text.php:245
+msgid "Zoom Out"
+msgstr ""
+
+#: extensions.php:88
+msgid "Overlay Color"
+msgstr ""
+
+#: extensions.php:107 extensions.php:115
+msgid "Background Parallax"
+msgstr ""
+
+#: extensions.php:116
+msgid "Add parallax scrolling effect to background image"
+msgstr ""
+
+#: extensions.php:129
+msgid "Scroll Speed"
+msgstr ""
+
+#: extensions.php:130
+msgid "factor that control speed of scroll animation"
+msgstr ""
+
+#: extensions.php:155 extensions.php:163
+msgid "Background On Scroll"
+msgstr ""
+
+#: extensions.php:164
+msgid "Add background color change on scroll"
+msgstr ""
+
+#: extensions.php:177 widgets/gallery-animated.php:285
+#: widgets/navigation-menu.php:394 widgets/slider-flip.php:228
+#: widgets/slider-velo.php:187
+msgid "Background Color"
+msgstr ""
+
+#: extensions.php:201
+msgid "Link Options"
+msgstr ""
+
+#: extensions.php:209
+msgid "Link to side menu"
+msgstr ""
+
+#: extensions.php:210
+msgid "Add link to element to open side menu when clicking"
+msgstr ""
+
+#: extensions.php:223
+msgid "Link to fullscreen menu"
+msgstr ""
+
+#: extensions.php:224
+msgid "Add link to element to open fullscreen menu when clicking"
+msgstr ""
+
+#: extensions.php:253
+msgid "Sticky Options"
+msgstr ""
+
+#: extensions.php:261
+msgid "Enbale Sticky Effect"
+msgstr ""
+
+#: extensions.php:262
+msgid "Enbale this option to sticky this element to parent element"
+msgstr ""
+
+#: extensions.php:275
+msgid "Top Spacing (px)"
+msgstr ""
+
+#: extensions.php:276
+msgid "Additional top spacing of the element when it becomes sticky"
+msgstr ""
+
+#: extensions.php:301
+msgid "Custom Animation"
+msgstr ""
+
+#: extensions.php:309
+msgid "Scroll Animation"
+msgstr ""
+
+#: extensions.php:310
+msgid "Add animation to element when scrolling through page contents"
+msgstr ""
+
+#: extensions.php:323 extensions.php:651
+msgid "Disable for"
+msgstr ""
+
+#: extensions.php:327 extensions.php:655 widgets/blog-posts.php:320
+#: widgets/gallery-grid.php:298 widgets/gallery-grid.php:324
+#: widgets/gallery-justified.php:293 widgets/gallery-justified.php:319
+#: widgets/gallery-masonry.php:284 widgets/gallery-masonry.php:310
+#: widgets/gallery-proofing.php:262 widgets/gallery-proofing.php:288
+#: widgets/portfolio-3d-overlay.php:315 widgets/portfolio-classic.php:306
+#: widgets/portfolio-contain.php:307 widgets/portfolio-grid-overlay.php:306
+#: widgets/portfolio-grid.php:306 widgets/portfolio-masonry-grid.php:255
+#: widgets/portfolio-masonry.php:278 widgets/pricing-table.php:244
+#: widgets/service-grid.php:269 widgets/team-grid.php:247
+#: widgets/video-grid.php:257
+msgid "None"
+msgstr ""
+
+#: extensions.php:328 extensions.php:656 widgets/blog-posts.php:321
+#: widgets/gallery-grid.php:325 widgets/gallery-justified.php:320
+#: widgets/gallery-masonry.php:311 widgets/gallery-proofing.php:289
+#: widgets/portfolio-3d-overlay.php:316 widgets/portfolio-classic.php:307
+#: widgets/portfolio-contain.php:308 widgets/portfolio-grid-overlay.php:307
+#: widgets/portfolio-grid.php:307 widgets/portfolio-masonry-grid.php:256
+#: widgets/portfolio-masonry.php:279 widgets/pricing-table.php:245
+#: widgets/service-grid.php:270 widgets/team-grid.php:248
+#: widgets/video-grid.php:258
+msgid "Mobile and Tablet"
+msgstr ""
+
+#: extensions.php:329 extensions.php:657 widgets/blog-posts.php:322
+#: widgets/gallery-grid.php:326 widgets/gallery-justified.php:321
+#: widgets/gallery-masonry.php:312 widgets/gallery-proofing.php:290
+#: widgets/portfolio-3d-overlay.php:317 widgets/portfolio-classic.php:308
+#: widgets/portfolio-contain.php:309 widgets/portfolio-grid-overlay.php:308
+#: widgets/portfolio-grid.php:308 widgets/portfolio-masonry-grid.php:257
+#: widgets/portfolio-masonry.php:280 widgets/pricing-table.php:246
+#: widgets/service-grid.php:271 widgets/team-grid.php:249
+#: widgets/video-grid.php:259
+msgid "Mobile"
+msgstr ""
+
+#: extensions.php:387
+msgid "Smoothness"
+msgstr ""
+
+#: extensions.php:388
+msgid "factor that slowdown the animation, the more the smoothier"
+msgstr ""
+
+#: extensions.php:430 extensions.php:780
+msgid "Scale X"
+msgstr ""
+
+#: extensions.php:453 extensions.php:803
+msgid "Scale Y"
+msgstr ""
+
+#: extensions.php:476
+msgid "Scale Z"
+msgstr ""
+
+#: extensions.php:499 extensions.php:826
+msgid "Rotate X"
+msgstr ""
+
+#: extensions.php:522 extensions.php:849
+msgid "Rotate Y"
+msgstr ""
+
+#: extensions.php:545 extensions.php:872
+msgid "Rotate Z"
+msgstr ""
+
+#: extensions.php:568 extensions.php:895
+msgid "Translate X"
+msgstr ""
+
+#: extensions.php:591 extensions.php:918
+msgid "Translate Y"
+msgstr ""
+
+#: extensions.php:614 extensions.php:941
+msgid "Translate Z"
+msgstr ""
+
+#: extensions.php:637 widgets/gallery-grid.php:306
+#: widgets/gallery-justified.php:301 widgets/gallery-masonry.php:292
+#: widgets/gallery-proofing.php:270 widgets/portfolio-3d-overlay.php:297
+#: widgets/portfolio-classic.php:288 widgets/portfolio-contain.php:289
+#: widgets/portfolio-grid-overlay.php:288 widgets/portfolio-grid.php:288
+#: widgets/portfolio-masonry.php:260 widgets/pricing-table.php:226
+#: widgets/service-grid.php:251 widgets/video-grid.php:239
+msgid "Entrance Animation"
+msgstr ""
+
+#: extensions.php:638
+msgid "Add custom entrance animation to element"
+msgstr ""
+
+#: extensions.php:669 extensions.php:1130 extensions.php:1152
+msgid "Easing"
+msgstr ""
+
+#: extensions.php:673 extensions.php:1156
+msgid "linear"
+msgstr ""
+
+#: extensions.php:674 extensions.php:1157
+msgid "ease"
+msgstr ""
+
+#: extensions.php:675 extensions.php:1158
+msgid "ease-in"
+msgstr ""
+
+#: extensions.php:676 extensions.php:1159
+msgid "ease-out"
+msgstr ""
+
+#: extensions.php:677 extensions.php:1160
+msgid "ease-in-out"
+msgstr ""
+
+#: extensions.php:678 extensions.php:1161
+msgid "easeInQuad"
+msgstr ""
+
+#: extensions.php:679 extensions.php:1162
+msgid "easeInCubic"
+msgstr ""
+
+#: extensions.php:680 extensions.php:1163
+msgid "easeInQuart"
+msgstr ""
+
+#: extensions.php:681 extensions.php:1164
+msgid "easeInQuint"
+msgstr ""
+
+#: extensions.php:682 extensions.php:1165
+msgid "easeInSine"
+msgstr ""
+
+#: extensions.php:683 extensions.php:1166
+msgid "easeInExpo"
+msgstr ""
+
+#: extensions.php:684 extensions.php:1167
+msgid "easeInCirc"
+msgstr ""
+
+#: extensions.php:685 extensions.php:1168
+msgid "easeInBack"
+msgstr ""
+
+#: extensions.php:686 extensions.php:1169
+msgid "easeOutQuad"
+msgstr ""
+
+#: extensions.php:687 extensions.php:1170
+msgid "easeOutCubic"
+msgstr ""
+
+#: extensions.php:688 extensions.php:1171
+msgid "easeOutQuart"
+msgstr ""
+
+#: extensions.php:689 extensions.php:1172
+msgid "easeOutQuint"
+msgstr ""
+
+#: extensions.php:690 extensions.php:1173
+msgid "easeOutSine"
+msgstr ""
+
+#: extensions.php:691 extensions.php:1174
+msgid "easeOutExpo"
+msgstr ""
+
+#: extensions.php:692 extensions.php:1175
+msgid "easeOutCirc"
+msgstr ""
+
+#: extensions.php:693 extensions.php:1176
+msgid "easeOutBack"
+msgstr ""
+
+#: extensions.php:694 extensions.php:1177
+msgid "easeInOutQuad"
+msgstr ""
+
+#: extensions.php:695 extensions.php:1178
+msgid "easeInOutCubic"
+msgstr ""
+
+#: extensions.php:696 extensions.php:1179
+msgid "easeInOutQuart"
+msgstr ""
+
+#: extensions.php:697 extensions.php:1180
+msgid "easeInOutQuint"
+msgstr ""
+
+#: extensions.php:698 extensions.php:1181
+msgid "easeInOutSine"
+msgstr ""
+
+#: extensions.php:699 extensions.php:1182
+msgid "easeInOutExpo"
+msgstr ""
+
+#: extensions.php:700 extensions.php:1183
+msgid "easeInOutCirc"
+msgstr ""
+
+#: extensions.php:701 extensions.php:1184
+msgid "easeInOutBack"
+msgstr ""
+
+#: extensions.php:716 widgets/animated-text.php:266
+msgid "Animation Delay (ms)"
+msgstr ""
+
+#: extensions.php:735
+msgid "Animation Duration (ms)"
+msgstr ""
+
+#: extensions.php:754
+msgid "Opacity"
+msgstr ""
+
+#: extensions.php:964
+msgid "Skew X"
+msgstr ""
+
+#: extensions.php:987
+msgid "Skew Y"
+msgstr ""
+
+#: extensions.php:1010
+msgid "Transform Origin X"
+msgstr ""
+
+#: extensions.php:1033
+msgid "Transform Origin Y"
+msgstr ""
+
+#: extensions.php:1056
+msgid "Perspective"
+msgstr ""
+
+#: extensions.php:1079
+msgid "Mouse Parallax"
+msgstr ""
+
+#: extensions.php:1080
+msgid "Add parallax to element when moving mouse position"
+msgstr ""
+
+#: extensions.php:1093
+msgid "Depth"
+msgstr ""
+
+#: extensions.php:1116
+msgid "Infinite Animation"
+msgstr ""
+
+#: extensions.php:1117
+msgid "Add custom infinite animation to element"
+msgstr ""
+
+#: extensions.php:1134
+msgid "Swing 1"
+msgstr ""
+
+#: extensions.php:1135
+msgid "Swing 2"
+msgstr ""
+
+#: extensions.php:1136
+msgid "Wave"
+msgstr ""
+
+#: extensions.php:1137
+msgid "Tilt"
+msgstr ""
+
+#: extensions.php:1138
+msgid "Bounce"
+msgstr ""
+
+#: extensions.php:1139 widgets/animated-headline.php:123
+#: widgets/gallery-animated.php:231
+msgid "Scale"
+msgstr ""
+
+#: extensions.php:1140
+msgid "Spin"
+msgstr ""
+
+#: extensions.php:1196
+msgid "Animation Duration (s)"
+msgstr ""
+
+#: extensions.php:1212
+msgid "FadeOut Animation"
+msgstr ""
+
+#: extensions.php:1213
+msgid "Add fadeout animation  to element when scrolling"
+msgstr ""
+
+#: extensions.php:1226
+msgid "Velocity"
+msgstr ""
+
+#: extensions.php:1249
+msgid "FadeOut Direction"
+msgstr ""
+
+#: extensions.php:1253
+msgid "Up"
+msgstr ""
+
+#: extensions.php:1254
+msgid "Down"
+msgstr ""
+
+#: extensions.php:1255
+msgid "Still"
+msgstr ""
+
+#: gallery/tg-gallery.php:58
+msgid "Gallery Images"
+msgstr ""
+
+#: gallery/tg-gallery.php:100
+msgid "Allowed Files"
+msgstr ""
+
+#: gallery/tg-gallery.php:123
+msgid "Upload Image"
+msgstr ""
+
+#: gallery/tg-gallery.php:124
+msgid "Delete All Images"
+msgstr ""
+
+#: gallery/tg-gallery.php:131
+msgid "Remove"
+msgstr ""
+
+#: megamenu.php:31
+msgid "Elementor Mega Menu (optional)"
+msgstr ""
+
+#: megamenu.php:106
+msgid "No mega menu found. Please create one first"
+msgstr ""
+
+#: page-fields.php:65
+msgid "Default Menu"
+msgstr ""
+
+#: page-fields.php:121 page-fields.php:123
+msgid "Page Title"
+msgstr ""
+
+#: page-fields.php:121
+msgid "Transparent Header"
+msgstr ""
+
+#: page-fields.php:121
+msgid "Check this option if you want to display header in transparent"
+msgstr ""
+
+#: page-fields.php:123
+msgid "Hide Default Page Title"
+msgstr ""
+
+#: page-fields.php:123
+msgid "Check this option if you want to hide default page header"
+msgstr ""
+
+#: page-fields.php:125
+msgid "Page Tagline"
+msgstr ""
+
+#: page-fields.php:125
+msgid "Page Tagline (Optional)"
+msgstr ""
+
+#: page-fields.php:125
+msgid "Enter page tagline. It will displays under page title (*Note: HTML code also support)"
+msgstr ""
+
+#: page-fields.php:131
+msgid "Select Header (Optional)"
+msgstr ""
+
+#: page-fields.php:131
+msgid "Page Header (Optional)"
+msgstr ""
+
+#: page-fields.php:131
+msgid "Select this page header content if you want to display header content other than default one"
+msgstr ""
+
+#: page-fields.php:133
+msgid "Select Sticky Header (Optional)"
+msgstr ""
+
+#: page-fields.php:133
+msgid "Page Sticky Header (Optional)"
+msgstr ""
+
+#: page-fields.php:133
+msgid "Select this page sticky header content if you want to display header content other than default one"
+msgstr ""
+
+#: page-fields.php:135
+msgid "Select Transparent Header (Optional)"
+msgstr ""
+
+#: page-fields.php:135
+msgid "Page Transparent Header (Optional)"
+msgstr ""
+
+#: page-fields.php:135
+msgid "Select this page transparent header content if you want to display transparent header content other than default one"
+msgstr ""
+
+#: page-fields.php:137
+msgid "Select Sidebar (Optional)"
+msgstr ""
+
+#: page-fields.php:137
+msgid "Page Sidebar (Optional)"
+msgstr ""
+
+#: page-fields.php:137
+msgid "Select this page sidebar to display. To use this option, you have to select page template end with \"Sidebar\" only"
+msgstr ""
+
+#: page-fields.php:139
+msgid "Select Footer (Optional)"
+msgstr ""
+
+#: page-fields.php:139
+msgid "Page Footer (Optional)"
+msgstr ""
+
+#: page-fields.php:139
+msgid "Select this page footer content if you want to display footer content other than default one"
+msgstr ""
+
+#: page-fields.php:141
+msgid "Footer"
+msgstr ""
+
+#: page-fields.php:141
+msgid "Hide Footer"
+msgstr ""
+
+#: page-fields.php:141
+msgid "Check this option if you want to hide default page footer"
+msgstr ""
+
+#: post-fields.php:4
+msgid "Thumbnail"
+msgstr ""
+
+#: post-fields.php:30
+msgid "Blank Page"
+msgstr ""
+
+#: post-fields.php:42
+msgid "Use default course template"
+msgstr ""
+
+#: post-fields.php:56
+msgid "Post Layout"
+msgstr ""
+
+#: post-fields.php:56
+msgid "You can select layout of this single post page."
+msgstr ""
+
+#: post-fields.php:58
+msgid "Hide Featured Image"
+msgstr ""
+
+#: post-fields.php:58
+msgid "Check this option if you want to hide post's featured image "
+msgstr ""
+
+#: post-fields.php:61
+msgid "Skill Level"
+msgstr ""
+
+#: post-fields.php:61
+msgid "Enter Skill Level for this course ex. Beginner"
+msgstr ""
+
+#: post-fields.php:65 templates/course-grid/index.php:215
+#: templates/course-grid/index.php:352 templates/course-grid/index.php:505
+msgid "What you'll learn"
+msgstr ""
+
+#: post-fields.php:65
+msgid "Enter short detailed information about what customer will learn from this course"
+msgstr ""
+
+#: post-fields.php:70
+msgid "Link to Custom URL"
+msgstr ""
+
+#: post-fields.php:70
+msgid "Enter any URL to link this portfolio post (optional)"
+msgstr ""
+
+#: post-fields.php:100
+msgid "Course"
+msgstr ""
+
+#: post-fields.php:282
+msgid "Add another"
+msgstr ""
+
+#: templates/blog-carousel/index.php:189 templates/blog-posts/classic.php:132
+#: templates/blog-posts/grid.php:170 templates/blog-posts/list-circle.php:130
+#: templates/blog-posts/list.php:133 templates/blog-posts/masonry.php:170
+#: templates/blog-posts/metro.php:164
+msgid "Continue Reading"
+msgstr ""
+
+#: templates/blog-posts/index.php:100 templates/course-grid/index.php:654
+msgid "Page"
+msgstr ""
+
+#: templates/blog-posts/index.php:100 templates/course-grid/index.php:654
+msgid "of"
+msgstr ""
+
+#: templates/course-grid/index.php:243 templates/course-grid/index.php:380
+#: templates/course-grid/index.php:533
+msgid "ratings"
+msgstr ""
+
+#: templates/course-grid/index.php:247 templates/course-grid/index.php:384
+#: templates/course-grid/index.php:537
+msgid "rating"
+msgstr ""
+
+#: templates/course-grid/index.php:288 templates/course-grid/index.php:430
+#: templates/course-grid/index.php:564
+msgid "lessons"
+msgstr ""
+
+#: templates/course-grid/index.php:292 templates/course-grid/index.php:434
+#: templates/course-grid/index.php:568
+msgid "lesson"
+msgstr ""
+
+#: templates/course-grid/index.php:317 templates/course-grid/index.php:459
+#: templates/course-grid/index.php:593
+msgid "students"
+msgstr ""
+
+#: templates/course-grid/index.php:321 templates/course-grid/index.php:463
+#: templates/course-grid/index.php:597
+msgid "student"
+msgstr ""
+
+#: templates/food-menu/index.php:52 widgets/food-menu.php:167
+msgid "Nutrition Information"
+msgstr ""
+
+#: templates/gallery-proofing/index.php:110
+#: templates/portfolio-3d-overlay/index.php:153
+#: templates/portfolio-classic/index.php:155
+#: templates/portfolio-contain/index.php:153
+#: templates/portfolio-grid-overlay/index.php:153
+#: templates/portfolio-grid/index.php:155
+#: templates/portfolio-masonry-grid/index.php:132
+#: templates/portfolio-masonry/index.php:153 templates/video-grid/index.php:101
+msgid "All"
+msgstr ""
+
+#: templates/gallery-proofing/index.php:112
+#: templates/gallery-proofing/index.php:259
+msgid "Approve"
+msgstr ""
+
+#: templates/gallery-proofing/index.php:114
+msgid "Rejected"
+msgstr ""
+
+#: templates/gallery-proofing/index.php:258
+msgid "Download"
+msgstr ""
+
+#: templates/gallery-proofing/index.php:261
+msgid "Unapprove"
+msgstr ""
+
+#: templates/pricing-table/index.php:11
+msgid "Bill month"
+msgstr ""
+
+#: templates/pricing-table/index.php:13
+msgid "Bill yearly"
+msgstr ""
+
+#: templates/pricing-table/index.php:144
+msgid "Month"
+msgstr ""
+
+#: templates/pricing-table/index.php:145
+msgid "Year"
+msgstr ""
+
+#: templates/slider-slice/index.php:19
+msgid "Prev"
+msgstr ""
+
+#: templates/slider-slice/index.php:20
+msgid "Next"
+msgstr ""
+
+#: templates_source.php:30
+msgid "Ashton Templates"
+msgstr ""
+
+#: tools.php:349
+msgid "No \"type\" parameter has been setup. Check your settings, or provide the parameter as an argument."
+msgstr ""
+
+#: tools.php:609
+msgid "Purchase URL"
+msgstr ""
+
+#: widgets/album-grid.php:41
+msgid "Grid Album"
+msgstr ""
+
+#: widgets/album-grid.php:103 widgets/album-grid.php:240
+#: widgets/background-list.php:104 widgets/blog-carousel.php:128
+#: widgets/blog-posts.php:127 widgets/course-grid.php:145
+#: widgets/distortion-grid.php:101 widgets/flip-box.php:104
+#: widgets/food-menu.php:103 widgets/gallery-animated.php:103
+#: widgets/gallery-fullscreen.php:104 widgets/gallery-grid.php:103
+#: widgets/gallery-grid.php:337 widgets/gallery-horizontal.php:104
+#: widgets/gallery-horizontal.php:347 widgets/gallery-justified.php:103
+#: widgets/gallery-justified.php:332 widgets/gallery-masonry.php:103
+#: widgets/gallery-masonry.php:323 widgets/gallery-preview.php:104
+#: widgets/gallery-proofing.php:103 widgets/gallery-proofing.php:301
+#: widgets/horizontal-timeline.php:104 widgets/horizontal-timeline.php:271
+#: widgets/marquee-menu-effect.php:104
+#: widgets/mouse-driven-vertical-carousel.php:104 widgets/music-player.php:103
+#: widgets/portfolio-3d-overlay.php:103 widgets/portfolio-carousel.php:104
+#: widgets/portfolio-classic.php:103 widgets/portfolio-contain.php:103
+#: widgets/portfolio-coverflow.php:103 widgets/portfolio-grid-overlay.php:103
+#: widgets/portfolio-grid.php:103 widgets/portfolio-masonry-grid.php:103
+#: widgets/portfolio-masonry.php:103
+#: widgets/portfolio-timeline-vertical.php:103
+#: widgets/portfolio-timeline-vertical.php:352
+#: widgets/portfolio-timeline.php:104 widgets/portfolio-timeline.php:310
+#: widgets/pricing-table.php:103 widgets/search-form.php:104
+#: widgets/search.php:104 widgets/service-carousel.php:104
+#: widgets/service-grid.php:103 widgets/slider-animated-frame.php:104
+#: widgets/slider-animated-frame.php:218 widgets/slider-animated.php:104
+#: widgets/slider-animated.php:253 widgets/slider-clip-path.php:104
+#: widgets/slider-clip-path.php:205 widgets/slider-diagonal.php:104
+#: widgets/slider-fade-up.php:104 widgets/slider-fade-up.php:373
+#: widgets/slider-flip.php:104 widgets/slider-flip.php:274
+#: widgets/slider-glitch-slideshow.php:104
+#: widgets/slider-glitch-slideshow.php:255 widgets/slider-horizontal.php:104
+#: widgets/slider-horizontal.php:435 widgets/slider-image-carousel.php:104
+#: widgets/slider-image-carousel.php:306 widgets/slider-motion-reveal.php:104
+#: widgets/slider-motion-reveal.php:303 widgets/slider-multi-layouts.php:104
+#: widgets/slider-multi-layouts.php:327 widgets/slider-parallax.php:104
+#: widgets/slider-parallax.php:377 widgets/slider-popout.php:104
+#: widgets/slider-popout.php:209 widgets/slider-property-clip.php:104
+#: widgets/slider-property-clip.php:298 widgets/slider-room.php:104
+#: widgets/slider-room.php:221 widgets/slider-slice.php:104
+#: widgets/slider-split-carousel.php:104 widgets/slider-split-carousel.php:301
+#: widgets/slider-split-slick.php:104 widgets/slider-split-slick.php:161
+#: widgets/slider-synchronized-carousel.php:104
+#: widgets/slider-transitions.php:104 widgets/slider-transitions.php:229
+#: widgets/slider-velo.php:104 widgets/slider-velo.php:258
+#: widgets/slider-vertical-parallax.php:104
+#: widgets/slider-vertical-parallax.php:213 widgets/slider-zoom.php:104
+#: widgets/team-carousel.php:104 widgets/team-grid.php:103
+#: widgets/testimonial-card.php:104 widgets/testimonial-slider.php:104
+#: widgets/timeline.php:101 widgets/timeline.php:252 widgets/video-grid.php:103
+#: widgets/woocommerce-grid.php:143
+msgid "Content"
+msgstr ""
+
+#: widgets/album-grid.php:117 widgets/background-list.php:118
+#: widgets/distortion-grid.php:115 widgets/food-menu.php:117
+#: widgets/gallery-fullscreen.php:224 widgets/gallery-preview.php:224
+#: widgets/marquee-menu-effect.php:118
+#: widgets/mouse-driven-vertical-carousel.php:134
+#: widgets/portfolio-timeline-vertical.php:125
+#: widgets/portfolio-timeline.php:118 widgets/slider-animated-frame.php:118
+#: widgets/slider-animated.php:118 widgets/slider-clip-path.php:118
+#: widgets/slider-fade-up.php:118 widgets/slider-flip.php:118
+#: widgets/slider-glitch-slideshow.php:118
+#: widgets/slider-image-carousel.php:118 widgets/slider-motion-reveal.php:118
+#: widgets/slider-multi-layouts.php:118 widgets/slider-parallax.php:118
+#: widgets/slider-popout.php:118 widgets/slider-slice.php:118
+#: widgets/slider-split-carousel.php:118 widgets/slider-split-slick.php:118
+#: widgets/slider-synchronized-carousel.php:118 widgets/slider-velo.php:118
+#: widgets/slider-vertical-parallax.php:118 widgets/slider-zoom.php:118
+#: widgets/testimonial-card.php:118 widgets/testimonial-slider.php:118
+#: widgets/timeline.php:115 widgets/video-grid.php:117
+msgid "Image"
+msgstr ""
+
+#: widgets/album-grid.php:133 widgets/album-grid.php:295
+#: widgets/distortion-grid.php:139 widgets/distortion-grid.php:243
+#: widgets/horizontal-timeline.php:153 widgets/horizontal-timeline.php:239
+#: widgets/mouse-driven-vertical-carousel.php:150
+#: widgets/mouse-driven-vertical-carousel.php:336 widgets/music-player.php:142
+#: widgets/music-player.php:255 widgets/portfolio-3d-overlay.php:385
+#: widgets/portfolio-carousel.php:357 widgets/portfolio-classic.php:427
+#: widgets/portfolio-contain.php:383 widgets/portfolio-coverflow.php:289
+#: widgets/portfolio-grid-overlay.php:376 widgets/portfolio-grid.php:373
+#: widgets/portfolio-masonry-grid.php:351 widgets/portfolio-masonry.php:363
+#: widgets/portfolio-timeline-vertical.php:141
+#: widgets/portfolio-timeline-vertical.php:320
+#: widgets/portfolio-timeline.php:161 widgets/portfolio-timeline.php:278
+#: widgets/slider-horizontal.php:134 widgets/slider-horizontal.php:403
+#: widgets/slider-image-carousel.php:134 widgets/slider-image-carousel.php:274
+#: widgets/slider-property-clip.php:202 widgets/slider-property-clip.php:204
+#: widgets/slider-property-clip.php:266 widgets/slider-split-carousel.php:134
+#: widgets/slider-split-carousel.php:269 widgets/team-carousel.php:356
+#: widgets/video-grid.php:141 widgets/video-grid.php:342
+msgid "Sub Title"
+msgstr ""
+
+#: widgets/album-grid.php:141 widgets/background-list.php:150
+#: widgets/distortion-grid.php:163 widgets/marquee-menu-effect.php:134
+#: widgets/portfolio-timeline-vertical.php:157
+#: widgets/portfolio-timeline.php:177 widgets/service-carousel.php:150
+#: widgets/slider-diagonal.php:147 widgets/slider-flip.php:150
+#: widgets/slider-glitch-slideshow.php:150 widgets/slider-horizontal.php:158
+#: widgets/slider-multi-layouts.php:180 widgets/slider-parallax.php:150
+#: widgets/slider-popout.php:150 widgets/slider-room.php:150
+#: widgets/slider-slice.php:134 widgets/slider-split-carousel.php:158
+#: widgets/slider-split-slick.php:134 widgets/slider-transitions.php:158
+#: widgets/slider-velo.php:150 widgets/slider-vertical-parallax.php:142
+#: widgets/slider-zoom.php:150 widgets/team-carousel.php:150
+#: widgets/team-grid.php:149
+msgid "Link URL"
+msgstr ""
+
+#: widgets/album-grid.php:150 widgets/distortion-grid.php:172
+#: widgets/horizontal-timeline.php:170 widgets/marquee-menu-effect.php:143
+#: widgets/mouse-driven-vertical-carousel.php:167 widgets/music-player.php:151
+#: widgets/portfolio-timeline-vertical.php:166
+#: widgets/portfolio-timeline.php:186 widgets/service-grid.php:150
+#: widgets/slider-animated-frame.php:159 widgets/slider-animated.php:159
+#: widgets/slider-clip-path.php:143 widgets/slider-diagonal.php:156
+#: widgets/slider-fade-up.php:159 widgets/slider-flip.php:159
+#: widgets/slider-glitch-slideshow.php:159 widgets/slider-horizontal.php:167
+#: widgets/slider-image-carousel.php:167 widgets/slider-motion-reveal.php:159
+#: widgets/slider-multi-layouts.php:189 widgets/slider-parallax.php:159
+#: widgets/slider-popout.php:159 widgets/slider-room.php:159
+#: widgets/slider-slice.php:143 widgets/slider-split-carousel.php:167
+#: widgets/slider-split-slick.php:143
+#: widgets/slider-synchronized-carousel.php:151
+#: widgets/slider-transitions.php:167 widgets/slider-velo.php:159
+#: widgets/slider-vertical-parallax.php:151 widgets/slider-zoom.php:159
+#: widgets/timeline.php:140 widgets/video-grid.php:158
+msgid "Slides"
+msgstr ""
+
+#: widgets/album-grid.php:166 widgets/course-grid.php:221
+#: widgets/gallery-animated.php:167 widgets/gallery-grid.php:167
+#: widgets/gallery-masonry.php:167 widgets/gallery-proofing.php:145
+#: widgets/portfolio-3d-overlay.php:193 widgets/portfolio-classic.php:193
+#: widgets/portfolio-contain.php:193 widgets/portfolio-grid-overlay.php:193
+#: widgets/portfolio-grid.php:193 widgets/portfolio-masonry-grid.php:153
+#: widgets/portfolio-masonry.php:162 widgets/pricing-table.php:196
+#: widgets/service-grid.php:166 widgets/team-grid.php:174
+#: widgets/video-grid.php:174 widgets/woocommerce-grid.php:150
+msgid "Columns"
+msgstr ""
+
+#: widgets/album-grid.php:184 widgets/blog-posts.php:134
+#: widgets/slider-multi-layouts.php:139
+msgid "Layout"
+msgstr ""
+
+#: widgets/album-grid.php:188 widgets/slider-multi-layouts.php:143
+msgid "Layout 1"
+msgstr ""
+
+#: widgets/album-grid.php:189 widgets/slider-multi-layouts.php:144
+msgid "Layout 2"
+msgstr ""
+
+#: widgets/album-grid.php:190 widgets/slider-multi-layouts.php:145
+msgid "Layout 3"
+msgstr ""
+
+#: widgets/album-grid.php:191 widgets/slider-multi-layouts.php:146
+msgid "Layout 4"
+msgstr ""
+
+#: widgets/album-grid.php:192 widgets/slider-multi-layouts.php:147
+msgid "Layout 5"
+msgstr ""
+
+#: widgets/album-grid.php:193 widgets/slider-multi-layouts.php:148
+msgid "Layout 6"
+msgstr ""
+
+#: widgets/album-grid.php:194 widgets/slider-multi-layouts.php:149
+msgid "Layout 7"
+msgstr ""
+
+#: widgets/album-grid.php:202 widgets/course-grid.php:239
+#: widgets/gallery-grid.php:185 widgets/gallery-masonry.php:185
+#: widgets/gallery-proofing.php:163 widgets/portfolio-3d-overlay.php:211
+#: widgets/portfolio-classic.php:211 widgets/portfolio-contain.php:211
+#: widgets/portfolio-grid-overlay.php:211 widgets/portfolio-grid.php:211
+#: widgets/service-grid.php:184 widgets/team-grid.php:192
+#: widgets/video-grid.php:192
+msgid "Column Spacing"
+msgstr ""
+
+#: widgets/album-grid.php:214
+msgid "Glare Effect"
+msgstr ""
+
+#: widgets/album-grid.php:226 widgets/album-grid.php:249
+#: widgets/background-list.php:226 widgets/gallery-grid.php:346
+#: widgets/gallery-justified.php:341 widgets/gallery-masonry.php:332
+#: widgets/portfolio-timeline-vertical.php:252 widgets/slider-clip-path.php:159
+#: widgets/slider-parallax.php:258 widgets/slider-split-slick.php:170
+#: widgets/slider-transitions.php:183 widgets/slider-vertical-parallax.php:167
+msgid "Background Overlay"
+msgstr ""
+
+#: widgets/album-grid.php:272 widgets/background-list.php:249
+#: widgets/blog-carousel.php:395 widgets/blog-posts.php:365
+#: widgets/course-grid.php:373 widgets/distortion-grid.php:220
+#: widgets/food-menu.php:216 widgets/gallery-fullscreen.php:356
+#: widgets/gallery-grid.php:358 widgets/gallery-justified.php:353
+#: widgets/gallery-masonry.php:344 widgets/gallery-preview.php:272
+#: widgets/marquee-menu-effect.php:170
+#: widgets/mouse-driven-vertical-carousel.php:313 widgets/music-player.php:232
+#: widgets/portfolio-3d-overlay.php:337 widgets/portfolio-carousel.php:321
+#: widgets/portfolio-classic.php:328 widgets/portfolio-contain.php:329
+#: widgets/portfolio-coverflow.php:239 widgets/portfolio-grid-overlay.php:328
+#: widgets/portfolio-grid.php:328 widgets/portfolio-masonry-grid.php:277
+#: widgets/portfolio-masonry.php:300
+#: widgets/portfolio-timeline-vertical.php:275 widgets/pricing-table.php:375
+#: widgets/service-carousel.php:342 widgets/service-grid.php:336
+#: widgets/slider-animated-frame.php:195 widgets/slider-animated.php:208
+#: widgets/slider-clip-path.php:182 widgets/slider-diagonal.php:260
+#: widgets/slider-fade-up.php:327 widgets/slider-flip.php:251
+#: widgets/slider-glitch-slideshow.php:232
+#: widgets/slider-image-carousel.php:251 widgets/slider-motion-reveal.php:248
+#: widgets/slider-multi-layouts.php:304 widgets/slider-parallax.php:310
+#: widgets/slider-popout.php:186 widgets/slider-property-clip.php:243
+#: widgets/slider-room.php:198 widgets/slider-slice.php:236
+#: widgets/slider-split-slick.php:182
+#: widgets/slider-synchronized-carousel.php:233
+#: widgets/slider-transitions.php:206 widgets/slider-velo.php:235
+#: widgets/slider-vertical-parallax.php:190 widgets/slider-zoom.php:297
+#: widgets/team-carousel.php:342 widgets/video-grid.php:279
+#: widgets/woocommerce-grid.php:237
+msgid "Title Color"
+msgstr ""
+
+#: widgets/album-grid.php:285 widgets/background-list.php:262
+#: widgets/blog-carousel.php:387 widgets/blog-posts.php:378
+#: widgets/course-grid.php:386 widgets/distortion-grid.php:233
+#: widgets/food-menu.php:229 widgets/gallery-fullscreen.php:369
+#: widgets/gallery-grid.php:371 widgets/gallery-justified.php:366
+#: widgets/gallery-masonry.php:357 widgets/gallery-preview.php:285
+#: widgets/horizontal-timeline.php:229 widgets/marquee-menu-effect.php:183
+#: widgets/mouse-driven-vertical-carousel.php:326 widgets/music-player.php:245
+#: widgets/portfolio-3d-overlay.php:350 widgets/portfolio-carousel.php:313
+#: widgets/portfolio-classic.php:343 widgets/portfolio-contain.php:344
+#: widgets/portfolio-coverflow.php:252 widgets/portfolio-grid-overlay.php:341
+#: widgets/portfolio-grid.php:341 widgets/portfolio-masonry-grid.php:290
+#: widgets/portfolio-masonry.php:314
+#: widgets/portfolio-timeline-vertical.php:288
+#: widgets/portfolio-timeline.php:268 widgets/pricing-table.php:412
+#: widgets/service-carousel.php:334 widgets/service-grid.php:349
+#: widgets/slider-animated-frame.php:208 widgets/slider-animated.php:221
+#: widgets/slider-clip-path.php:195 widgets/slider-diagonal.php:273
+#: widgets/slider-fade-up.php:340 widgets/slider-flip.php:264
+#: widgets/slider-glitch-slideshow.php:245 widgets/slider-horizontal.php:393
+#: widgets/slider-image-carousel.php:264 widgets/slider-motion-reveal.php:261
+#: widgets/slider-multi-layouts.php:317 widgets/slider-parallax.php:323
+#: widgets/slider-popout.php:199 widgets/slider-property-clip.php:256
+#: widgets/slider-room.php:211 widgets/slider-slice.php:271
+#: widgets/slider-split-carousel.php:259
+#: widgets/slider-synchronized-carousel.php:246
+#: widgets/slider-transitions.php:219 widgets/slider-velo.php:248
+#: widgets/slider-vertical-parallax.php:203 widgets/slider-zoom.php:310
+#: widgets/team-carousel.php:334 widgets/timeline.php:242
+#: widgets/video-grid.php:305 widgets/woocommerce-grid.php:250
+msgid "Title Typography"
+msgstr ""
+
+#: widgets/album-grid.php:304 widgets/distortion-grid.php:252
+#: widgets/mouse-driven-vertical-carousel.php:345 widgets/music-player.php:264
+#: widgets/portfolio-3d-overlay.php:394 widgets/portfolio-classic.php:436
+#: widgets/portfolio-contain.php:392 widgets/portfolio-coverflow.php:298
+#: widgets/portfolio-grid-overlay.php:385 widgets/portfolio-grid.php:382
+#: widgets/portfolio-masonry-grid.php:360 widgets/portfolio-masonry.php:372
+#: widgets/portfolio-timeline-vertical.php:329
+#: widgets/slider-horizontal.php:412 widgets/slider-image-carousel.php:283
+#: widgets/slider-property-clip.php:275 widgets/team-carousel.php:374
+#: widgets/video-grid.php:351
+msgid "Sub Title Color"
+msgstr ""
+
+#: widgets/album-grid.php:317 widgets/distortion-grid.php:265
+#: widgets/horizontal-timeline.php:261
+#: widgets/mouse-driven-vertical-carousel.php:358 widgets/music-player.php:277
+#: widgets/portfolio-3d-overlay.php:407 widgets/portfolio-carousel.php:367
+#: widgets/portfolio-classic.php:449 widgets/portfolio-contain.php:405
+#: widgets/portfolio-coverflow.php:311 widgets/portfolio-grid-overlay.php:398
+#: widgets/portfolio-grid.php:395 widgets/portfolio-masonry-grid.php:373
+#: widgets/portfolio-masonry.php:385
+#: widgets/portfolio-timeline-vertical.php:342
+#: widgets/portfolio-timeline.php:300 widgets/slider-horizontal.php:425
+#: widgets/slider-image-carousel.php:296 widgets/slider-property-clip.php:288
+#: widgets/slider-split-carousel.php:291 widgets/team-carousel.php:366
+#: widgets/video-grid.php:364 widgets/woocommerce-grid.php:309
+msgid "Sub Title Typography"
+msgstr ""
+
+#: widgets/album-grid.php:327
+msgid "Grid Border"
+msgstr ""
+
+#: widgets/album-grid.php:336 widgets/gallery-grid.php:233
+#: widgets/gallery-justified.php:227 widgets/gallery-masonry.php:219
+#: widgets/gallery-proofing.php:197 widgets/portfolio-masonry-grid.php:215
+#: widgets/portfolio-masonry.php:224 widgets/timeline.php:193
+msgid "Border Color"
+msgstr ""
+
+#: widgets/album-grid.php:348
+msgid "Border Width (in px)"
+msgstr ""
+
+#: widgets/animated-headline.php:42
+msgid "Animated Headline"
+msgstr ""
+
+#: widgets/animated-headline.php:104 widgets/animated-headline.php:220
+msgid "Headline"
+msgstr ""
+
+#: widgets/animated-headline.php:111
+msgid "Animation"
+msgstr ""
+
+#: widgets/animated-headline.php:115
+msgid "Rotate"
+msgstr ""
+
+#: widgets/animated-headline.php:116
+msgid "Rotate 2"
+msgstr ""
+
+#: widgets/animated-headline.php:117
+msgid "Rotate 3"
+msgstr ""
+
+#: widgets/animated-headline.php:118
+msgid "Type"
+msgstr ""
+
+#: widgets/animated-headline.php:119
+msgid "Loading Bar"
+msgstr ""
+
+#: widgets/animated-headline.php:120 widgets/gallery-fullscreen.php:276
+msgid "Slide"
+msgstr ""
+
+#: widgets/animated-headline.php:121
+msgid "Clip"
+msgstr ""
+
+#: widgets/animated-headline.php:122
+msgid "Zoom"
+msgstr ""
+
+#: widgets/animated-headline.php:124
+msgid "Push"
+msgstr ""
+
+#: widgets/animated-headline.php:132
+msgid "Before Animated Text"
+msgstr ""
+
+#: widgets/animated-headline.php:142 widgets/animated-text.php:104
+msgid "Text"
+msgstr ""
+
+#: widgets/animated-headline.php:151 widgets/animated-text.php:42
+msgid "Animated Text"
+msgstr ""
+
+#: widgets/animated-headline.php:161
+msgid "After Animated Text"
+msgstr ""
+
+#: widgets/animated-headline.php:171 widgets/animated-text.php:137
+msgid "HTML Tag"
+msgstr ""
+
+#: widgets/animated-headline.php:175 widgets/animated-text.php:141
+msgid "H1"
+msgstr ""
+
+#: widgets/animated-headline.php:176 widgets/animated-text.php:142
+msgid "H2"
+msgstr ""
+
+#: widgets/animated-headline.php:177 widgets/animated-text.php:143
+msgid "H3"
+msgstr ""
+
+#: widgets/animated-headline.php:178 widgets/animated-text.php:144
+msgid "H4"
+msgstr ""
+
+#: widgets/animated-headline.php:179 widgets/animated-text.php:145
+msgid "H5"
+msgstr ""
+
+#: widgets/animated-headline.php:180 widgets/animated-text.php:146
+msgid "H6"
+msgstr ""
+
+#: widgets/animated-headline.php:181 widgets/animated-text.php:147
+msgid "div"
+msgstr ""
+
+#: widgets/animated-headline.php:182 widgets/animated-text.php:148
+msgid "span"
+msgstr ""
+
+#: widgets/animated-headline.php:183 widgets/animated-text.php:149
+msgid "p"
+msgstr ""
+
+#: widgets/animated-headline.php:191 widgets/animated-text.php:171
+#: widgets/gallery-proofing.php:354 widgets/marquee-menu-effect.php:213
+#: widgets/navigation-menu.php:184 widgets/navigation-menu.php:253
+#: widgets/portfolio-3d-overlay.php:426 widgets/portfolio-classic.php:351
+#: widgets/portfolio-classic.php:468 widgets/portfolio-contain.php:352
+#: widgets/portfolio-contain.php:424 widgets/portfolio-coverflow.php:260
+#: widgets/portfolio-grid-overlay.php:417 widgets/portfolio-grid.php:414
+#: widgets/portfolio-masonry-grid.php:298
+#: widgets/portfolio-masonry-grid.php:392 widgets/portfolio-masonry.php:334
+#: widgets/portfolio-masonry.php:404 widgets/slider-multi-layouts.php:279
+#: widgets/slider-parallax.php:281 widgets/team-grid.php:305
+#: widgets/video-grid.php:313 widgets/video-grid.php:383
+#: widgets/woocommerce-grid.php:258
+msgid "Alignment"
+msgstr ""
+
+#: widgets/animated-headline.php:195 widgets/animated-text.php:175
+#: widgets/animated-text.php:240 widgets/blog-posts.php:268
+#: widgets/gallery-proofing.php:358 widgets/marquee-menu-effect.php:217
+#: widgets/navigation-menu.php:188 widgets/navigation-menu.php:257
+#: widgets/portfolio-3d-overlay.php:430 widgets/portfolio-classic.php:355
+#: widgets/portfolio-classic.php:472 widgets/portfolio-contain.php:356
+#: widgets/portfolio-contain.php:428 widgets/portfolio-coverflow.php:264
+#: widgets/portfolio-grid-overlay.php:421 widgets/portfolio-grid.php:418
+#: widgets/portfolio-masonry-grid.php:302
+#: widgets/portfolio-masonry-grid.php:396 widgets/portfolio-masonry.php:338
+#: widgets/portfolio-masonry.php:408 widgets/slider-fade-up.php:267
+#: widgets/slider-multi-layouts.php:283 widgets/slider-parallax.php:285
+#: widgets/slider-property-clip.php:138 widgets/team-grid.php:309
+#: widgets/video-grid.php:317 widgets/video-grid.php:387
+#: widgets/woocommerce-grid.php:262
+msgid "Left"
+msgstr ""
+
+#: widgets/animated-headline.php:199 widgets/animated-text.php:179
+#: widgets/blog-posts.php:272 widgets/gallery-proofing.php:362
+#: widgets/marquee-menu-effect.php:221 widgets/navigation-menu.php:192
+#: widgets/navigation-menu.php:261 widgets/portfolio-3d-overlay.php:434
+#: widgets/portfolio-classic.php:359 widgets/portfolio-classic.php:476
+#: widgets/portfolio-contain.php:360 widgets/portfolio-contain.php:432
+#: widgets/portfolio-coverflow.php:268 widgets/portfolio-grid-overlay.php:425
+#: widgets/portfolio-grid.php:422 widgets/portfolio-masonry-grid.php:306
+#: widgets/portfolio-masonry-grid.php:400 widgets/portfolio-masonry.php:342
+#: widgets/portfolio-masonry.php:412 widgets/slider-fade-up.php:271
+#: widgets/slider-multi-layouts.php:284 widgets/slider-parallax.php:289
+#: widgets/team-grid.php:313 widgets/video-grid.php:321
+#: widgets/video-grid.php:391 widgets/woocommerce-grid.php:266
+msgid "Center"
+msgstr ""
+
+#: widgets/animated-headline.php:203 widgets/animated-text.php:183
+#: widgets/animated-text.php:241 widgets/blog-posts.php:276
+#: widgets/gallery-proofing.php:366 widgets/marquee-menu-effect.php:225
+#: widgets/navigation-menu.php:196 widgets/navigation-menu.php:265
+#: widgets/portfolio-3d-overlay.php:438 widgets/portfolio-classic.php:363
+#: widgets/portfolio-classic.php:480 widgets/portfolio-contain.php:364
+#: widgets/portfolio-contain.php:436 widgets/portfolio-coverflow.php:272
+#: widgets/portfolio-grid-overlay.php:429 widgets/portfolio-grid.php:426
+#: widgets/portfolio-masonry-grid.php:310
+#: widgets/portfolio-masonry-grid.php:404 widgets/portfolio-masonry.php:346
+#: widgets/portfolio-masonry.php:416 widgets/slider-fade-up.php:275
+#: widgets/slider-multi-layouts.php:285 widgets/slider-parallax.php:293
+#: widgets/slider-property-clip.php:139 widgets/team-grid.php:317
+#: widgets/video-grid.php:325 widgets/video-grid.php:395
+#: widgets/woocommerce-grid.php:270
+msgid "Right"
+msgstr ""
+
+#: widgets/animated-headline.php:229 widgets/animated-text.php:290
+msgid "Text Color"
+msgstr ""
+
+#: widgets/animated-headline.php:250 widgets/animated-text.php:311
+#: widgets/navigation-menu.php:136 widgets/navigation-menu.php:221
+#: widgets/search-form.php:182 widgets/search.php:170 widgets/team-grid.php:297
+#: widgets/team-grid.php:358 widgets/team-grid.php:390
+msgid "Typography"
+msgstr ""
+
+#: widgets/animated-headline.php:258
+msgid "Animated Text Color"
+msgstr ""
+
+#: widgets/animated-headline.php:271
+msgid "Animated Text Typography"
+msgstr ""
+
+#: widgets/animated-text.php:115
+msgid "Type your title here"
+msgstr ""
+
+#: widgets/animated-text.php:122 widgets/background-list.php:304
+#: widgets/blog-posts.php:452 widgets/distortion-grid.php:307
+#: widgets/portfolio-coverflow.php:321 widgets/portfolio-timeline.php:342
+#: widgets/slider-animated.php:307 widgets/slider-fade-up.php:428
+#: widgets/slider-flip.php:306 widgets/slider-image-carousel.php:338
+#: widgets/slider-popout.php:241 widgets/slider-synchronized-carousel.php:256
+#: widgets/slider-transitions.php:261 widgets/slider-velo.php:290
+#: widgets/slider-zoom.php:352
+msgid "Link"
+msgstr ""
+
+#: widgets/animated-text.php:124
+msgid "Paste URL or type"
+msgstr ""
+
+#: widgets/animated-text.php:157
+msgid "Delimiter Type"
+msgstr ""
+
+#: widgets/animated-text.php:161
+msgid "Character"
+msgstr ""
+
+#: widgets/animated-text.php:162
+msgid "Word"
+msgstr ""
+
+#: widgets/animated-text.php:163
+msgid "Sentence"
+msgstr ""
+
+#: widgets/animated-text.php:198 widgets/gallery-fullscreen.php:288
+#: widgets/portfolio-timeline-vertical.php:233
+msgid "Transition Speed (in milli-seconds)"
+msgstr ""
+
+#: widgets/animated-text.php:217
+msgid "Transition Duration (in milli-seconds)"
+msgstr ""
+
+#: widgets/animated-text.php:236
+msgid "Transition from"
+msgstr ""
+
+#: widgets/animated-text.php:242
+msgid "Top"
+msgstr ""
+
+#: widgets/animated-text.php:243
+msgid "Bottom"
+msgstr ""
+
+#: widgets/animated-text.php:253
+msgid "Transition Overflow"
+msgstr ""
+
+#: widgets/animated-text.php:257
+msgid "Visible"
+msgstr ""
+
+#: widgets/animated-text.php:258
+msgid "Hidden"
+msgstr ""
+
+#: widgets/background-list.php:42
+msgid "Background List"
+msgstr ""
+
+#: widgets/background-list.php:134 widgets/background-list.php:272
+#: widgets/food-menu.php:133 widgets/food-menu.php:251
+#: widgets/gallery-fullscreen.php:252 widgets/gallery-fullscreen.php:411
+#: widgets/gallery-preview.php:252 widgets/gallery-preview.php:327
+#: widgets/horizontal-timeline.php:161
+#: widgets/portfolio-timeline-vertical.php:149
+#: widgets/portfolio-timeline.php:169 widgets/service-carousel.php:134
+#: widgets/service-carousel.php:356 widgets/service-grid.php:141
+#: widgets/service-grid.php:359 widgets/slider-animated-frame.php:134
+#: widgets/slider-animated.php:134 widgets/slider-clip-path.php:134
+#: widgets/slider-fade-up.php:134 widgets/slider-flip.php:134
+#: widgets/slider-glitch-slideshow.php:134 widgets/slider-horizontal.php:142
+#: widgets/slider-image-carousel.php:142 widgets/slider-motion-reveal.php:134
+#: widgets/slider-multi-layouts.php:164 widgets/slider-parallax.php:134
+#: widgets/slider-popout.php:134 widgets/slider-property-clip.php:211
+#: widgets/slider-room.php:134 widgets/slider-split-carousel.php:142
+#: widgets/slider-transitions.php:142 widgets/slider-velo.php:134
+#: widgets/slider-vertical-parallax.php:134 widgets/slider-zoom.php:134
+#: widgets/slider-zoom.php:320 widgets/team-carousel.php:142
+#: widgets/team-carousel.php:388 widgets/team-grid.php:141
+#: widgets/team-grid.php:368 widgets/testimonial-card.php:134
+#: widgets/testimonial-card.php:311 widgets/testimonial-slider.php:126
+#: widgets/testimonial-slider.php:341 widgets/timeline.php:131
+msgid "Description"
+msgstr ""
+
+#: widgets/background-list.php:142 widgets/distortion-grid.php:155
+#: widgets/service-carousel.php:142 widgets/slider-flip.php:142
+#: widgets/slider-glitch-slideshow.php:142 widgets/slider-horizontal.php:150
+#: widgets/slider-multi-layouts.php:172 widgets/slider-parallax.php:142
+#: widgets/slider-popout.php:142 widgets/slider-room.php:142
+#: widgets/slider-split-carousel.php:150 widgets/slider-transitions.php:150
+#: widgets/slider-velo.php:142 widgets/slider-zoom.php:142
+msgid "Link Title"
+msgstr ""
+
+#: widgets/background-list.php:159
+msgid "Slides (Max. 4)"
+msgstr ""
+
+#: widgets/background-list.php:175 widgets/gallery-fullscreen.php:199
+#: widgets/gallery-preview.php:168
+#: widgets/mouse-driven-vertical-carousel.php:183
+#: widgets/portfolio-timeline-vertical.php:182 widgets/search-form.php:134
+#: widgets/slider-diagonal.php:199 widgets/slider-glitch-slideshow.php:175
+#: widgets/slider-multi-layouts.php:232 widgets/slider-parallax.php:175
+#: widgets/slider-property-clip.php:170 widgets/slider-slice.php:186
+#: widgets/slider-zoom.php:175
+msgid "Height"
+msgstr ""
+
+#: widgets/background-list.php:203
+msgid "Transition (in milliseconds)"
+msgstr ""
+
+#: widgets/background-list.php:281 widgets/food-menu.php:260
+#: widgets/gallery-fullscreen.php:420 widgets/gallery-preview.php:336
+#: widgets/service-carousel.php:374 widgets/service-grid.php:368
+#: widgets/slider-animated-frame.php:227 widgets/slider-animated.php:262
+#: widgets/slider-clip-path.php:214 widgets/slider-fade-up.php:405
+#: widgets/slider-flip.php:283 widgets/slider-glitch-slideshow.php:264
+#: widgets/slider-image-carousel.php:315 widgets/slider-motion-reveal.php:312
+#: widgets/slider-multi-layouts.php:336 widgets/slider-parallax.php:386
+#: widgets/slider-popout.php:218 widgets/slider-property-clip.php:307
+#: widgets/slider-room.php:230 widgets/slider-transitions.php:238
+#: widgets/slider-velo.php:267 widgets/slider-vertical-parallax.php:222
+#: widgets/slider-zoom.php:329 widgets/team-carousel.php:406
+#: widgets/testimonial-card.php:320 widgets/testimonial-slider.php:350
+msgid "Description Color"
+msgstr ""
+
+#: widgets/background-list.php:294 widgets/food-menu.php:273
+#: widgets/gallery-fullscreen.php:445 widgets/gallery-preview.php:349
+#: widgets/service-carousel.php:366 widgets/service-grid.php:381
+#: widgets/slider-animated-frame.php:240 widgets/slider-animated.php:275
+#: widgets/slider-clip-path.php:229 widgets/slider-fade-up.php:418
+#: widgets/slider-flip.php:296 widgets/slider-glitch-slideshow.php:277
+#: widgets/slider-image-carousel.php:328 widgets/slider-motion-reveal.php:325
+#: widgets/slider-multi-layouts.php:349 widgets/slider-parallax.php:399
+#: widgets/slider-popout.php:231 widgets/slider-property-clip.php:320
+#: widgets/slider-room.php:243 widgets/slider-transitions.php:251
+#: widgets/slider-velo.php:280 widgets/slider-vertical-parallax.php:235
+#: widgets/slider-zoom.php:342 widgets/team-carousel.php:398
+#: widgets/testimonial-card.php:333 widgets/testimonial-slider.php:363
+msgid "Description Typography"
+msgstr ""
+
+#: widgets/background-list.php:313 widgets/slider-multi-layouts.php:357
+#: widgets/slider-popout.php:250 widgets/slider-transitions.php:270
+#: widgets/slider-velo.php:299
+msgid "Link Font Color"
+msgstr ""
+
+#: widgets/background-list.php:325 widgets/slider-popout.php:262
+#: widgets/slider-transitions.php:282 widgets/slider-velo.php:311
+msgid "Link Border Color"
+msgstr ""
+
+#: widgets/background-list.php:338 widgets/blog-posts.php:474
+#: widgets/distortion-grid.php:341 widgets/slider-animated.php:343
+#: widgets/slider-fade-up.php:462 widgets/slider-flip.php:329
+#: widgets/slider-horizontal.php:479 widgets/slider-image-carousel.php:372
+#: widgets/slider-multi-layouts.php:371 widgets/slider-popout.php:275
+#: widgets/slider-split-carousel.php:345
+#: widgets/slider-synchronized-carousel.php:290
+#: widgets/slider-transitions.php:295 widgets/slider-velo.php:326
+#: widgets/slider-zoom.php:375
+msgid "Link Typography"
+msgstr ""
+
+#: widgets/blog-carousel.php:42
+msgid "Blog Carousel"
+msgstr ""
+
+#: widgets/blog-carousel.php:135
+msgid "All Items"
+msgstr ""
+
+#: widgets/blog-carousel.php:153 widgets/blog-posts.php:170
+msgid "Categories"
+msgstr ""
+
+#: widgets/blog-carousel.php:163
+msgid "Show Post Categories"
+msgstr ""
+
+#: widgets/blog-carousel.php:175 widgets/blog-posts.php:201
+msgid "Show Featured Image"
+msgstr ""
+
+#: widgets/blog-carousel.php:187 widgets/blog-posts.php:213
+msgid "Show Post Date"
+msgstr ""
+
+#: widgets/blog-carousel.php:199 widgets/blog-posts.php:249
+msgid "Text Display"
+msgstr ""
+
+#: widgets/blog-carousel.php:203 widgets/blog-carousel.php:441
+#: widgets/blog-posts.php:253 widgets/blog-posts.php:420
+#: widgets/course-grid.php:430 widgets/distortion-grid.php:147
+#: widgets/distortion-grid.php:275
+msgid "Excerpt"
+msgstr ""
+
+#: widgets/blog-carousel.php:204 widgets/blog-posts.php:254
+msgid "Full Content"
+msgstr ""
+
+#: widgets/blog-carousel.php:205 widgets/blog-posts.php:255
+msgid "No text"
+msgstr ""
+
+#: widgets/blog-carousel.php:213 widgets/blog-posts.php:286
+#: widgets/course-grid.php:284
+msgid "Excerpt Length"
+msgstr ""
+
+#: widgets/blog-carousel.php:231 widgets/blog-posts.php:225
+msgid "Show Continue Reading"
+msgstr ""
+
+#: widgets/blog-carousel.php:245 widgets/blog-posts.php:182
+#: widgets/gallery-proofing.php:138 widgets/portfolio-3d-overlay.php:186
+#: widgets/portfolio-carousel.php:175 widgets/portfolio-classic.php:186
+#: widgets/portfolio-contain.php:186 widgets/portfolio-grid-overlay.php:186
+#: widgets/portfolio-grid.php:186 widgets/portfolio-masonry.php:155
+#: widgets/service-carousel.php:196 widgets/slider-fade-up.php:177
+#: widgets/slider-horizontal.php:185 widgets/slider-split-carousel.php:185
+#: widgets/team-carousel.php:196
+msgid "Options"
+msgstr ""
+
+#: widgets/blog-carousel.php:252 widgets/portfolio-carousel.php:154
+#: widgets/service-carousel.php:175 widgets/team-carousel.php:175
+msgid "Initials Items"
+msgstr ""
+
+#: widgets/blog-carousel.php:271 widgets/gallery-fullscreen.php:168
+#: widgets/gallery-horizontal.php:266 widgets/gallery-preview.php:191
+#: widgets/portfolio-carousel.php:220
+#: widgets/portfolio-timeline-vertical.php:202 widgets/service-carousel.php:241
+#: widgets/slider-horizontal.php:290 widgets/slider-parallax.php:203
+#: widgets/slider-zoom.php:217 widgets/team-carousel.php:241
+#: widgets/testimonial-card.php:167 widgets/testimonial-slider.php:167
+msgid "Auto Play"
+msgstr ""
+
+#: widgets/blog-carousel.php:283 widgets/gallery-fullscreen.php:180
+#: widgets/gallery-horizontal.php:278 widgets/gallery-preview.php:203
+#: widgets/portfolio-carousel.php:232
+#: widgets/portfolio-timeline-vertical.php:214 widgets/service-carousel.php:253
+#: widgets/slider-horizontal.php:302 widgets/slider-parallax.php:215
+#: widgets/slider-zoom.php:198 widgets/team-carousel.php:253
+#: widgets/testimonial-card.php:179 widgets/testimonial-slider.php:179
+msgid "Timer (in seconds)"
+msgstr ""
+
+#: widgets/blog-carousel.php:302 widgets/blog-posts.php:237
+#: widgets/course-grid.php:251 widgets/gallery-horizontal.php:321
+#: widgets/gallery-preview.php:368 widgets/portfolio-carousel.php:251
+#: widgets/service-carousel.php:272 widgets/slider-horizontal.php:345
+#: widgets/slider-parallax.php:246 widgets/slider-zoom.php:229
+#: widgets/team-carousel.php:272 widgets/testimonial-card.php:198
+msgid "Show Pagination"
+msgstr ""
+
+#: widgets/blog-carousel.php:314 widgets/portfolio-carousel.php:263
+#: widgets/service-carousel.php:284 widgets/team-carousel.php:284
+msgid "Stage Padding"
+msgstr ""
+
+#: widgets/blog-carousel.php:333 widgets/portfolio-carousel.php:282
+#: widgets/service-carousel.php:303 widgets/team-carousel.php:303
+msgid "Item Margin"
+msgstr ""
+
+#: widgets/blog-carousel.php:352 widgets/blog-posts.php:331
+#: widgets/gallery-horizontal.php:183 widgets/portfolio-classic.php:265
+#: widgets/service-carousel.php:218 widgets/slider-fade-up.php:240
+#: widgets/slider-synchronized-carousel.php:167 widgets/team-carousel.php:218
+msgid "Image Border Radius"
+msgstr ""
+
+#: widgets/blog-carousel.php:409
+msgid "Post Meta"
+msgstr ""
+
+#: widgets/blog-carousel.php:419
+msgid "Post Meta Typography"
+msgstr ""
+
+#: widgets/blog-carousel.php:427
+msgid "Post Meta Color"
+msgstr ""
+
+#: widgets/blog-carousel.php:451 widgets/blog-posts.php:442
+#: widgets/course-grid.php:452 widgets/distortion-grid.php:297
+msgid "Excerpt Typography"
+msgstr ""
+
+#: widgets/blog-carousel.php:459 widgets/blog-posts.php:429
+#: widgets/course-grid.php:439 widgets/distortion-grid.php:284
+msgid "Excerpt Color"
+msgstr ""
+
+#: widgets/blog-carousel.php:473 widgets/portfolio-carousel.php:389
+#: widgets/service-carousel.php:456 widgets/slider-horizontal.php:525
+#: widgets/slider-slice.php:281 widgets/slider-synchronized-carousel.php:300
+#: widgets/slider-transitions.php:305 widgets/team-carousel.php:420
+#: widgets/testimonial-card.php:343
+msgid "Pagination"
+msgstr ""
+
+#: widgets/blog-carousel.php:482 widgets/gallery-horizontal.php:381
+#: widgets/gallery-preview.php:406 widgets/portfolio-carousel.php:398
+#: widgets/service-carousel.php:465 widgets/slider-animated.php:375
+#: widgets/slider-horizontal.php:534 widgets/slider-slice.php:290
+#: widgets/slider-synchronized-carousel.php:309 widgets/team-carousel.php:429
+msgid "Pagination Color"
+msgstr ""
+
+#: widgets/blog-carousel.php:494 widgets/portfolio-carousel.php:410
+#: widgets/service-carousel.php:477
+#: widgets/slider-synchronized-carousel.php:321 widgets/team-carousel.php:441
+#: widgets/testimonial-card.php:364
+msgid "Pagination Active Color"
+msgstr ""
+
+#: widgets/blog-carousel.php:508 widgets/blog-posts.php:484
+#: widgets/horizontal-timeline.php:136 widgets/portfolio-timeline.php:144
+msgid "Date & Month"
+msgstr ""
+
+#: widgets/blog-carousel.php:517 widgets/blog-posts.php:529
+msgid "Date & Month Border Radius"
+msgstr ""
+
+#: widgets/blog-carousel.php:540 widgets/blog-posts.php:493
+msgid "Date & Month Background Color"
+msgstr ""
+
+#: widgets/blog-carousel.php:552 widgets/blog-posts.php:505
+msgid "Date Color"
+msgstr ""
+
+#: widgets/blog-carousel.php:564 widgets/blog-posts.php:517
+msgid "Month Color"
+msgstr ""
+
+#: widgets/blog-posts.php:41
+msgid "Blog Posts"
+msgstr ""
+
+#: widgets/blog-posts.php:138
+msgid "Classic"
+msgstr ""
+
+#: widgets/blog-posts.php:139
+msgid "Grid"
+msgstr ""
+
+#: widgets/blog-posts.php:140
+msgid "Grid Overlay"
+msgstr ""
+
+#: widgets/blog-posts.php:141
+msgid "Masonry"
+msgstr ""
+
+#: widgets/blog-posts.php:142
+msgid "List"
+msgstr ""
+
+#: widgets/blog-posts.php:143
+msgid "Metro"
+msgstr ""
+
+#: widgets/blog-posts.php:144
+msgid "Metro Overlay"
+msgstr ""
+
+#: widgets/blog-posts.php:152 widgets/course-grid.php:203
+msgid "Posts Per Page"
+msgstr ""
+
+#: widgets/blog-posts.php:189
+msgid "Show Post Meta Data"
+msgstr ""
+
+#: widgets/blog-posts.php:264 widgets/slider-fade-up.php:263
+msgid "Text Alignment"
+msgstr ""
+
+#: widgets/blog-posts.php:304
+msgid "Strip HTML from Post Content"
+msgstr ""
+
+#: widgets/blog-posts.php:316 widgets/gallery-grid.php:320
+#: widgets/gallery-justified.php:315 widgets/gallery-masonry.php:306
+#: widgets/gallery-proofing.php:284 widgets/portfolio-3d-overlay.php:311
+#: widgets/portfolio-classic.php:302 widgets/portfolio-contain.php:303
+#: widgets/portfolio-grid-overlay.php:302 widgets/portfolio-grid.php:302
+#: widgets/portfolio-masonry-grid.php:251 widgets/portfolio-masonry.php:274
+#: widgets/pricing-table.php:240 widgets/service-grid.php:265
+#: widgets/team-grid.php:243 widgets/video-grid.php:253
+msgid "Disable entrance animation for"
+msgstr ""
+
+#: widgets/blog-posts.php:323 widgets/gallery-grid.php:327
+#: widgets/gallery-justified.php:322 widgets/gallery-masonry.php:313
+#: widgets/gallery-proofing.php:291 widgets/portfolio-3d-overlay.php:318
+#: widgets/portfolio-classic.php:309 widgets/portfolio-contain.php:310
+#: widgets/portfolio-grid-overlay.php:309 widgets/portfolio-grid.php:309
+#: widgets/portfolio-masonry-grid.php:258 widgets/portfolio-masonry.php:281
+#: widgets/pricing-table.php:247 widgets/service-grid.php:272
+#: widgets/team-grid.php:250 widgets/video-grid.php:260
+msgid "Disable All"
+msgstr ""
+
+#: widgets/blog-posts.php:388
+msgid "Post Meta Data"
+msgstr ""
+
+#: widgets/blog-posts.php:397
+msgid "Post Meta Data Color"
+msgstr ""
+
+#: widgets/blog-posts.php:410
+msgid "Post Meta Data Typography"
+msgstr ""
+
+#: widgets/blog-posts.php:461 widgets/distortion-grid.php:316
+#: widgets/portfolio-coverflow.php:349 widgets/portfolio-timeline.php:351
+#: widgets/slider-animated.php:316 widgets/slider-fade-up.php:437
+#: widgets/slider-flip.php:315 widgets/slider-image-carousel.php:347
+#: widgets/slider-property-clip.php:328
+#: widgets/slider-synchronized-carousel.php:265 widgets/slider-zoom.php:361
+msgid "Link Color"
+msgstr ""
+
+#: widgets/course-grid.php:41
+msgid "Course Grid"
+msgstr ""
+
+#: widgets/course-grid.php:152
+msgid "Grid Template"
+msgstr ""
+
+#: widgets/course-grid.php:156 widgets/navigation-menu.php:125
+msgid "Style 1"
+msgstr ""
+
+#: widgets/course-grid.php:157 widgets/navigation-menu.php:126
+msgid "Style 2"
+msgstr ""
+
+#: widgets/course-grid.php:158 widgets/navigation-menu.php:127
+msgid "Style 3"
+msgstr ""
+
+#: widgets/course-grid.php:166 widgets/portfolio-3d-overlay.php:110
+#: widgets/portfolio-carousel.php:111 widgets/portfolio-classic.php:110
+#: widgets/portfolio-contain.php:110 widgets/portfolio-coverflow.php:110
+#: widgets/portfolio-grid-overlay.php:110 widgets/portfolio-grid.php:110
+#: widgets/portfolio-masonry-grid.php:110 widgets/portfolio-masonry.php:110
+msgid "Filter by Categories"
+msgstr ""
+
+#: widgets/course-grid.php:176
+msgid "Filter by Tags"
+msgstr ""
+
+#: widgets/course-grid.php:186 widgets/portfolio-3d-overlay.php:120
+#: widgets/portfolio-carousel.php:121 widgets/portfolio-classic.php:120
+#: widgets/portfolio-contain.php:120 widgets/portfolio-coverflow.php:120
+#: widgets/portfolio-grid-overlay.php:120 widgets/portfolio-grid.php:120
+#: widgets/portfolio-masonry-grid.php:120 widgets/portfolio-masonry.php:120
+msgid "Sort By"
+msgstr ""
+
+#: widgets/course-grid.php:190 widgets/woocommerce-grid.php:190
+msgid "Default"
+msgstr ""
+
+#: widgets/course-grid.php:191 widgets/gallery-animated.php:155
+#: widgets/gallery-animated.php:220 widgets/gallery-fullscreen.php:156
+#: widgets/gallery-grid.php:155 widgets/gallery-horizontal.php:156
+#: widgets/gallery-justified.php:155 widgets/gallery-masonry.php:155
+#: widgets/gallery-preview.php:156 widgets/gallery-proofing.php:127
+#: widgets/woocommerce-grid.php:194
+msgid "Random"
+msgstr ""
+
+#: widgets/course-grid.php:192
+msgid "Published Date"
+msgstr ""
+
+#: widgets/course-grid.php:194
+msgid "Price (Low to High)"
+msgstr ""
+
+#: widgets/course-grid.php:195
+msgid "Price (High to Low)"
+msgstr ""
+
+#: widgets/course-grid.php:263 widgets/gallery-justified.php:251
+msgid "Hover Effect"
+msgstr ""
+
+#: widgets/course-grid.php:277 widgets/course-grid.php:462
+msgid "Meta Data"
+msgstr ""
+
+#: widgets/course-grid.php:302
+msgid "Show Rating"
+msgstr ""
+
+#: widgets/course-grid.php:314
+msgid "Show Lesson"
+msgstr ""
+
+#: widgets/course-grid.php:326
+msgid "Show Student Number"
+msgstr ""
+
+#: widgets/course-grid.php:338
+msgid "Show Price"
+msgstr ""
+
+#: widgets/course-grid.php:350 widgets/food-menu.php:193
+msgid "Show Tooltip"
+msgstr ""
+
+#: widgets/course-grid.php:394 widgets/slider-horizontal.php:357
+#: widgets/slider-image-carousel.php:227 widgets/slider-split-carousel.php:226
+msgid "Content Background Color"
+msgstr ""
+
+#: widgets/course-grid.php:407
+msgid "Content Border Color"
+msgstr ""
+
+#: widgets/course-grid.php:420 widgets/testimonial-card.php:269
+#: widgets/testimonial-slider.php:267
+msgid "Card Shadow"
+msgstr ""
+
+#: widgets/course-grid.php:471
+msgid "Meta Data Color"
+msgstr ""
+
+#: widgets/course-grid.php:484
+msgid "Meta Data Typography"
+msgstr ""
+
+#: widgets/course-grid.php:494
+msgid "Pricing"
+msgstr ""
+
+#: widgets/course-grid.php:503
+msgid "Pricing Background Color"
+msgstr ""
+
+#: widgets/course-grid.php:515
+msgid "Pricing Font Color"
+msgstr ""
+
+#: widgets/course-grid.php:528
+msgid "Pricing Typography"
+msgstr ""
+
+#: widgets/distortion-grid.php:39
+msgid "Distortion Hover Grid"
+msgstr ""
+
+#: widgets/distortion-grid.php:123
+msgid "Image on hover"
+msgstr ""
+
+#: widgets/distortion-grid.php:188
+msgid "Theme"
+msgstr ""
+
+#: widgets/distortion-grid.php:192
+msgid "Theme 1"
+msgstr ""
+
+#: widgets/distortion-grid.php:193
+msgid "Theme 2"
+msgstr ""
+
+#: widgets/distortion-grid.php:194
+msgid "Theme 3"
+msgstr ""
+
+#: widgets/distortion-grid.php:195
+msgid "Theme 4"
+msgstr ""
+
+#: widgets/distortion-grid.php:196
+msgid "Theme 5"
+msgstr ""
+
+#: widgets/distortion-grid.php:197
+msgid "Theme 6"
+msgstr ""
+
+#: widgets/distortion-grid.php:198
+msgid "Theme 7"
+msgstr ""
+
+#: widgets/distortion-grid.php:199
+msgid "Theme 8"
+msgstr ""
+
+#: widgets/distortion-grid.php:200
+msgid "Theme 9"
+msgstr ""
+
+#: widgets/distortion-grid.php:201
+msgid "Theme 10"
+msgstr ""
+
+#: widgets/distortion-grid.php:328 widgets/portfolio-coverflow.php:373
+#: widgets/slider-animated.php:329 widgets/slider-fade-up.php:449
+#: widgets/slider-image-carousel.php:359
+#: widgets/slider-synchronized-carousel.php:277
+msgid "Link Hover Color"
+msgstr ""
+
+#: widgets/flip-box.php:42
+msgid "Flip Box"
+msgstr ""
+
+#: widgets/flip-box.php:111
+msgid "Default Background Image"
+msgstr ""
+
+#: widgets/flip-box.php:119
+msgid "Default Icon"
+msgstr ""
+
+#: widgets/flip-box.php:127
+msgid "Icon Max Width (in px)"
+msgstr ""
+
+#: widgets/flip-box.php:150
+msgid "Default Title"
+msgstr ""
+
+#: widgets/flip-box.php:166
+msgid "Flip Background Image"
+msgstr ""
+
+#: widgets/flip-box.php:174
+msgid "Flip Title"
+msgstr ""
+
+#: widgets/flip-box.php:182
+msgid "Flip Button Title"
+msgstr ""
+
+#: widgets/flip-box.php:190
+msgid "Flip Button Link"
+msgstr ""
+
+#: widgets/flip-box.php:203 widgets/gallery-fullscreen.php:233
+#: widgets/gallery-horizontal.php:168 widgets/gallery-preview.php:233
+#: widgets/slider-diagonal.php:126 widgets/slider-horizontal.php:192
+#: widgets/slider-multi-layouts.php:126 widgets/slider-property-clip.php:120
+#: widgets/timeline.php:168
+msgid "Image Size"
+msgstr ""
+
+#: widgets/flip-box.php:213 widgets/gallery-horizontal.php:204
+#: widgets/music-player.php:167 widgets/portfolio-coverflow.php:175
+#: widgets/slider-animated.php:175 widgets/slider-horizontal.php:206
+#: widgets/slider-image-carousel.php:183 widgets/slider-motion-reveal.php:175
+#: widgets/slider-split-carousel.php:192
+msgid "Height (in px)"
+msgstr ""
+
+#: widgets/flip-box.php:235 widgets/gallery-grid.php:245
+#: widgets/gallery-masonry.php:231 widgets/gallery-proofing.php:209
+#: widgets/music-player.php:189 widgets/navigation-menu.php:289
+#: widgets/portfolio-3d-overlay.php:265 widgets/portfolio-carousel.php:197
+#: widgets/portfolio-contain.php:265 widgets/portfolio-grid-overlay.php:265
+#: widgets/portfolio-grid.php:265 widgets/portfolio-masonry-grid.php:227
+#: widgets/portfolio-masonry.php:236 widgets/portfolio-timeline.php:221
+#: widgets/service-grid.php:218 widgets/slider-animated-frame.php:340
+#: widgets/slider-room.php:343 widgets/team-grid.php:219
+#: widgets/testimonial-card.php:245 widgets/testimonial-slider.php:243
+#: widgets/video-grid.php:216
+msgid "Border Radius"
+msgstr ""
+
+#: widgets/flip-box.php:273
+msgid "Default Content"
+msgstr ""
+
+#: widgets/flip-box.php:282
+msgid "Default Title Color"
+msgstr ""
+
+#: widgets/flip-box.php:295
+msgid "Default Title Typography"
+msgstr ""
+
+#: widgets/flip-box.php:303
+msgid "Default Description Color"
+msgstr ""
+
+#: widgets/flip-box.php:316
+msgid "Default Description Typography"
+msgstr ""
+
+#: widgets/flip-box.php:326
+msgid "Flip Content"
+msgstr ""
+
+#: widgets/flip-box.php:335
+msgid "Flip Title Color"
+msgstr ""
+
+#: widgets/flip-box.php:348
+msgid "Flip Title Typography"
+msgstr ""
+
+#: widgets/flip-box.php:356
+msgid "Flip Button Background Color"
+msgstr ""
+
+#: widgets/flip-box.php:369
+msgid "Flip Button Font Color"
+msgstr ""
+
+#: widgets/flip-box.php:381
+msgid "Flip Button Hover Background Color"
+msgstr ""
+
+#: widgets/flip-box.php:394
+msgid "Flip Button Hover Font Color"
+msgstr ""
+
+#: widgets/flip-box.php:407 widgets/pricing-table.php:640
+#: widgets/service-carousel.php:446 widgets/slider-animated-frame.php:332
+#: widgets/slider-glitch-slideshow.php:358 widgets/slider-parallax.php:491
+#: widgets/slider-room.php:335
+msgid "Button Typography"
+msgstr ""
+
+#: widgets/food-menu.php:41
+msgid "Food Menu"
+msgstr ""
+
+#: widgets/food-menu.php:141 widgets/food-menu.php:283
+#: widgets/pricing-table.php:422 widgets/woocommerce-grid.php:287
+msgid "Price"
+msgstr ""
+
+#: widgets/food-menu.php:144 widgets/pricing-table.php:128
+msgid "$10"
+msgstr ""
+
+#: widgets/food-menu.php:150
+msgid "Sale Price"
+msgstr ""
+
+#: widgets/food-menu.php:153
+msgid "$7"
+msgstr ""
+
+#: widgets/food-menu.php:159 widgets/video-grid.php:149
+msgid "Tag"
+msgstr ""
+
+#: widgets/food-menu.php:161
+msgid "Enter special tag for this menu ex. Barista Selection (optional)"
+msgstr ""
+
+#: widgets/food-menu.php:168
+msgid "Enter Nutrition information ex. calories etc. for this menu (optional)"
+msgstr ""
+
+#: widgets/food-menu.php:177
+msgid "Menus"
+msgstr ""
+
+#: widgets/food-menu.php:237
+msgid "Title Dotted Color"
+msgstr ""
+
+#: widgets/food-menu.php:292 widgets/pricing-table.php:431
+#: widgets/woocommerce-grid.php:296
+msgid "Price Color"
+msgstr ""
+
+#: widgets/food-menu.php:304
+msgid "Sale Price Color"
+msgstr ""
+
+#: widgets/food-menu.php:317 widgets/pricing-table.php:471
+msgid "Price Typography"
+msgstr ""
+
+#: widgets/food-menu.php:327
+msgid "Special Tag"
+msgstr ""
+
+#: widgets/food-menu.php:336
+msgid "Special Tag Color"
+msgstr ""
+
+#: widgets/food-menu.php:348
+msgid "Special Tag Background Color"
+msgstr ""
+
+#: widgets/food-menu.php:360
+msgid "Special Tag Border Color"
+msgstr ""
+
+#: widgets/food-menu.php:373
+msgid "Special Tag Typography"
+msgstr ""
+
+#: widgets/food-menu.php:383
+msgid "Nutrition"
+msgstr ""
+
+#: widgets/food-menu.php:392
+msgid "Nutrition Color"
+msgstr ""
+
+#: widgets/food-menu.php:405
+msgid "Nutrition Background Color"
+msgstr ""
+
+#: widgets/gallery-animated.php:41
+msgid "Animated Gallery"
+msgstr ""
+
+#: widgets/gallery-animated.php:110 widgets/gallery-fullscreen.php:111
+#: widgets/gallery-grid.php:110 widgets/gallery-horizontal.php:111
+#: widgets/gallery-justified.php:110 widgets/gallery-masonry.php:110
+#: widgets/gallery-preview.php:111
+msgid "Gallery Content Type"
+msgstr ""
+
+#: widgets/gallery-animated.php:114 widgets/gallery-fullscreen.php:115
+#: widgets/gallery-grid.php:114 widgets/gallery-horizontal.php:115
+#: widgets/gallery-justified.php:114 widgets/gallery-masonry.php:114
+#: widgets/gallery-preview.php:115
+msgid "Media Library"
+msgstr ""
+
+#: widgets/gallery-animated.php:115 widgets/gallery-fullscreen.php:116
+#: widgets/gallery-grid.php:115 widgets/gallery-horizontal.php:116
+#: widgets/gallery-justified.php:115 widgets/gallery-masonry.php:115
+#: widgets/gallery-preview.php:116
+msgid "Gallery Post Type"
+msgstr ""
+
+#: widgets/gallery-animated.php:123 widgets/gallery-fullscreen.php:124
+#: widgets/gallery-grid.php:123 widgets/gallery-horizontal.php:124
+#: widgets/gallery-justified.php:123 widgets/gallery-masonry.php:123
+#: widgets/gallery-preview.php:124 widgets/slider-property-clip.php:111
+msgid "Add Images"
+msgstr ""
+
+#: widgets/gallery-animated.php:135 widgets/gallery-fullscreen.php:136
+#: widgets/gallery-grid.php:135 widgets/gallery-horizontal.php:136
+#: widgets/gallery-justified.php:135 widgets/gallery-masonry.php:135
+#: widgets/gallery-preview.php:136 widgets/gallery-proofing.php:110
+msgid "Gallery"
+msgstr ""
+
+#: widgets/gallery-animated.php:148 widgets/gallery-fullscreen.php:149
+#: widgets/gallery-grid.php:148 widgets/gallery-horizontal.php:149
+#: widgets/gallery-justified.php:148 widgets/gallery-masonry.php:148
+#: widgets/gallery-preview.php:149 widgets/gallery-proofing.php:120
+msgid "Images Sorting"
+msgstr ""
+
+#: widgets/gallery-animated.php:152 widgets/gallery-fullscreen.php:153
+#: widgets/gallery-grid.php:152 widgets/gallery-horizontal.php:153
+#: widgets/gallery-justified.php:152 widgets/gallery-masonry.php:152
+#: widgets/gallery-preview.php:153 widgets/gallery-proofing.php:124
+msgid "Default Gallery Images"
+msgstr ""
+
+#: widgets/gallery-animated.php:153 widgets/gallery-fullscreen.php:154
+#: widgets/gallery-grid.php:153 widgets/gallery-horizontal.php:154
+#: widgets/gallery-justified.php:153 widgets/gallery-masonry.php:153
+#: widgets/gallery-preview.php:154 widgets/gallery-proofing.php:125
+#: widgets/portfolio-3d-overlay.php:126 widgets/portfolio-carousel.php:127
+#: widgets/portfolio-classic.php:126 widgets/portfolio-contain.php:126
+#: widgets/portfolio-coverflow.php:126 widgets/portfolio-grid-overlay.php:126
+#: widgets/portfolio-grid.php:126 widgets/portfolio-masonry-grid.php:126
+#: widgets/portfolio-masonry.php:126
+msgid "Newest"
+msgstr ""
+
+#: widgets/gallery-animated.php:154 widgets/gallery-fullscreen.php:155
+#: widgets/gallery-grid.php:154 widgets/gallery-horizontal.php:155
+#: widgets/gallery-justified.php:154 widgets/gallery-masonry.php:154
+#: widgets/gallery-preview.php:155 widgets/gallery-proofing.php:126
+#: widgets/portfolio-3d-overlay.php:127 widgets/portfolio-carousel.php:128
+#: widgets/portfolio-classic.php:127 widgets/portfolio-contain.php:127
+#: widgets/portfolio-coverflow.php:127 widgets/portfolio-grid-overlay.php:127
+#: widgets/portfolio-grid.php:127 widgets/portfolio-masonry-grid.php:127
+#: widgets/portfolio-masonry.php:127
+msgid "Oldest"
+msgstr ""
+
+#: widgets/gallery-animated.php:185
+msgid "Rows"
+msgstr ""
+
+#: widgets/gallery-animated.php:203 widgets/gallery-grid.php:197
+#: widgets/portfolio-3d-overlay.php:251 widgets/portfolio-carousel.php:182
+#: widgets/portfolio-classic.php:251 widgets/portfolio-contain.php:251
+#: widgets/portfolio-grid-overlay.php:251 widgets/portfolio-grid.php:251
+#: widgets/service-carousel.php:203 widgets/team-carousel.php:203
+#: widgets/team-grid.php:204
+msgid "Image Dimension"
+msgstr ""
+
+#: widgets/gallery-animated.php:207 widgets/gallery-grid.php:202
+#: widgets/portfolio-3d-overlay.php:256 widgets/portfolio-carousel.php:187
+#: widgets/portfolio-classic.php:256 widgets/portfolio-contain.php:256
+#: widgets/portfolio-grid-overlay.php:256 widgets/portfolio-grid.php:256
+#: widgets/service-carousel.php:208 widgets/team-carousel.php:208
+#: widgets/team-grid.php:209
+msgid "Square"
+msgstr ""
+
+#: widgets/gallery-animated.php:208 widgets/portfolio-carousel.php:189
+#: widgets/service-carousel.php:210 widgets/team-carousel.php:210
+msgid "Original"
+msgstr ""
+
+#: widgets/gallery-animated.php:216
+msgid "Animation Type"
+msgstr ""
+
+#: widgets/gallery-animated.php:221
+msgid "Show Hide"
+msgstr ""
+
+#: widgets/gallery-animated.php:222
+msgid "Fade In/Out"
+msgstr ""
+
+#: widgets/gallery-animated.php:223
+msgid "Slide Left"
+msgstr ""
+
+#: widgets/gallery-animated.php:224
+msgid "Slide Right"
+msgstr ""
+
+#: widgets/gallery-animated.php:225
+msgid "Slide Top"
+msgstr ""
+
+#: widgets/gallery-animated.php:226
+msgid "Slide Bottom"
+msgstr ""
+
+#: widgets/gallery-animated.php:227
+msgid "Rotate Left"
+msgstr ""
+
+#: widgets/gallery-animated.php:228
+msgid "Rotate Right"
+msgstr ""
+
+#: widgets/gallery-animated.php:229
+msgid "Rotate Top"
+msgstr ""
+
+#: widgets/gallery-animated.php:230
+msgid "Rotate Bottom"
+msgstr ""
+
+#: widgets/gallery-animated.php:232
+msgid "Rotate 3D"
+msgstr ""
+
+#: widgets/gallery-animated.php:233
+msgid "Rotate Left Scale"
+msgstr ""
+
+#: widgets/gallery-animated.php:234
+msgid "Rotate Right Scale"
+msgstr ""
+
+#: widgets/gallery-animated.php:235
+msgid "Rotate Top Scale"
+msgstr ""
+
+#: widgets/gallery-animated.php:236
+msgid "Rotate Bottom Scale"
+msgstr ""
+
+#: widgets/gallery-animated.php:244
+msgid "Animation Speed (in milliseconds)"
+msgstr ""
+
+#: widgets/gallery-animated.php:264
+msgid "Interval Time (in milliseconds)"
+msgstr ""
+
+#: widgets/gallery-animated.php:265
+msgid "Images will be replaced every selected interval time"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:42
+msgid "Fullscreen Gallery"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:237 widgets/gallery-preview.php:237
+msgid "Contain"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:238 widgets/gallery-preview.php:238
+msgid "Cover"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:246 widgets/gallery-preview.php:246
+msgid "Image Content"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:251 widgets/gallery-fullscreen.php:379
+#: widgets/gallery-preview.php:251 widgets/gallery-preview.php:295
+msgid "Caption"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:263
+msgid "Transition"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:272
+msgid "Transition Effect"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:277
+msgid "Fade"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:278
+msgid "Cube"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:279
+msgid "Coverflow"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:280
+msgid "Flip"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:309 widgets/horizontal-timeline.php:303
+#: widgets/portfolio-timeline-vertical.php:384
+#: widgets/portfolio-timeline.php:381 widgets/slider-animated-frame.php:365
+#: widgets/slider-clip-path.php:239 widgets/slider-diagonal.php:283
+#: widgets/slider-fade-up.php:472 widgets/slider-glitch-slideshow.php:368
+#: widgets/slider-horizontal.php:489 widgets/slider-motion-reveal.php:335
+#: widgets/slider-multi-layouts.php:381 widgets/slider-popout.php:285
+#: widgets/slider-split-carousel.php:355 widgets/slider-velo.php:336
+#: widgets/testimonial-slider.php:373
+msgid "Navigation"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:318 widgets/gallery-horizontal.php:309
+#: widgets/gallery-preview.php:380 widgets/slider-horizontal.php:333
+#: widgets/slider-parallax.php:234
+msgid "Show Navigation"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:322
+msgid "On Hover"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:323
+msgid "Always"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:324
+msgid "Hide"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:332 widgets/gallery-horizontal.php:369
+#: widgets/gallery-preview.php:392 widgets/horizontal-timeline.php:312
+#: widgets/portfolio-timeline.php:390 widgets/slider-animated-frame.php:374
+#: widgets/slider-animated.php:362 widgets/slider-diagonal.php:292
+#: widgets/slider-fade-up.php:505 widgets/slider-glitch-slideshow.php:375
+#: widgets/slider-horizontal.php:511 widgets/slider-image-carousel.php:391
+#: widgets/slider-motion-reveal.php:344 widgets/slider-multi-layouts.php:390
+#: widgets/slider-popout.php:294 widgets/slider-room.php:366
+#: widgets/slider-split-carousel.php:376 widgets/slider-velo.php:345
+#: widgets/testimonial-card.php:352 widgets/testimonial-slider.php:394
+msgid "Navigation Color"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:388 widgets/gallery-preview.php:304
+msgid "Caption Color"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:401 widgets/gallery-preview.php:317
+msgid "Caption Typography"
+msgstr ""
+
+#: widgets/gallery-fullscreen.php:432
+msgid "Description Border Color"
+msgstr ""
+
+#: widgets/gallery-grid.php:41
+msgid "Grid Gallery"
+msgstr ""
+
+#: widgets/gallery-grid.php:201 widgets/portfolio-3d-overlay.php:255
+#: widgets/portfolio-carousel.php:186 widgets/portfolio-classic.php:255
+#: widgets/portfolio-contain.php:255 widgets/portfolio-grid-overlay.php:255
+#: widgets/portfolio-grid.php:255 widgets/service-carousel.php:207
+#: widgets/team-carousel.php:207 widgets/team-grid.php:208
+msgid "Landscape"
+msgstr ""
+
+#: widgets/gallery-grid.php:203 widgets/portfolio-3d-overlay.php:257
+#: widgets/portfolio-carousel.php:188 widgets/portfolio-classic.php:257
+#: widgets/portfolio-contain.php:257 widgets/portfolio-grid-overlay.php:257
+#: widgets/portfolio-grid.php:257 widgets/service-carousel.php:209
+#: widgets/team-carousel.php:209 widgets/team-grid.php:210
+msgid "Portrait"
+msgstr ""
+
+#: widgets/gallery-grid.php:211 widgets/gallery-justified.php:205
+#: widgets/gallery-masonry.php:197 widgets/gallery-proofing.php:175
+#: widgets/portfolio-masonry-grid.php:193 widgets/portfolio-masonry.php:202
+msgid "Border Width"
+msgstr ""
+
+#: widgets/gallery-grid.php:268 widgets/gallery-justified.php:263
+#: widgets/gallery-masonry.php:254 widgets/gallery-proofing.php:232
+msgid "Show Title on Hover"
+msgstr ""
+
+#: widgets/gallery-grid.php:280 widgets/gallery-justified.php:275
+#: widgets/gallery-masonry.php:266 widgets/gallery-proofing.php:244
+msgid "Image Lightbox"
+msgstr ""
+
+#: widgets/gallery-grid.php:292 widgets/gallery-justified.php:287
+#: widgets/gallery-masonry.php:278 widgets/gallery-proofing.php:256
+msgid "Lightbox Content"
+msgstr ""
+
+#: widgets/gallery-grid.php:297 widgets/gallery-justified.php:292
+#: widgets/gallery-masonry.php:283 widgets/gallery-proofing.php:261
+msgid "Title and Caption"
+msgstr ""
+
+#: widgets/gallery-grid.php:311 widgets/gallery-justified.php:306
+#: widgets/gallery-masonry.php:297 widgets/gallery-proofing.php:275
+#: widgets/portfolio-3d-overlay.php:302 widgets/portfolio-classic.php:293
+#: widgets/portfolio-contain.php:294 widgets/portfolio-grid-overlay.php:293
+#: widgets/portfolio-grid.php:293 widgets/portfolio-masonry.php:265
+#: widgets/pricing-table.php:231 widgets/service-grid.php:256
+#: widgets/video-grid.php:244
+msgid "Popout"
+msgstr ""
+
+#: widgets/gallery-grid.php:312 widgets/gallery-justified.php:307
+#: widgets/gallery-masonry.php:298 widgets/gallery-proofing.php:276
+#: widgets/portfolio-3d-overlay.php:303 widgets/portfolio-classic.php:294
+#: widgets/portfolio-contain.php:295 widgets/portfolio-grid-overlay.php:294
+#: widgets/portfolio-grid.php:294 widgets/portfolio-masonry.php:266
+#: widgets/pricing-table.php:232 widgets/service-grid.php:257
+#: widgets/video-grid.php:245
+msgid "Fade In"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:42
+msgid "Horizontal Gallery"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:172
+msgid "Small (default 440px x 440px max)"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:173 widgets/slider-diagonal.php:130
+#: widgets/slider-horizontal.php:196 widgets/slider-multi-layouts.php:130
+#: widgets/slider-property-clip.php:124 widgets/timeline.php:172
+msgid "Medium (default 768px x 768px max)"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:174 widgets/slider-diagonal.php:131
+#: widgets/slider-horizontal.php:197 widgets/slider-multi-layouts.php:131
+#: widgets/slider-property-clip.php:125 widgets/timeline.php:173
+msgid "Large (default 1024px x 1024px max)"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:175 widgets/slider-diagonal.php:132
+#: widgets/slider-horizontal.php:198 widgets/slider-multi-layouts.php:132
+#: widgets/slider-property-clip.php:126 widgets/timeline.php:174
+msgid "Original image resolution"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:196 widgets/navigation-menu.php:281
+msgid "Box Shadow"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:223
+msgid "Content Padding"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:235 widgets/slider-horizontal.php:244
+#: widgets/slider-split-carousel.php:214
+msgid "Fullscreen"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:247
+msgid "Spacing (in px)"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:297 widgets/slider-horizontal.php:321
+msgid "Loop"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:333
+msgid "Parallax Effect"
+msgstr ""
+
+#: widgets/gallery-horizontal.php:356 widgets/slider-clip-path.php:248
+#: widgets/slider-horizontal.php:498 widgets/slider-image-carousel.php:404
+#: widgets/slider-split-carousel.php:364 widgets/slider-split-slick.php:216
+#: widgets/testimonial-slider.php:382
+msgid "Navigation Background Color"
+msgstr ""
+
+#: widgets/gallery-justified.php:41
+msgid "Justified Gallery"
+msgstr ""
+
+#: widgets/gallery-justified.php:167
+msgid "Row Height"
+msgstr ""
+
+#: widgets/gallery-justified.php:186 widgets/navigation-menu.php:172
+#: widgets/navigation-menu.php:241
+msgid "Margin"
+msgstr ""
+
+#: widgets/gallery-justified.php:239
+msgid "Justify Last Row"
+msgstr ""
+
+#: widgets/gallery-masonry.php:41
+msgid "Masonry Gallery"
+msgstr ""
+
+#: widgets/gallery-preview.php:42
+msgid "Gallery Preview"
+msgstr ""
+
+#: widgets/gallery-preview.php:359 widgets/slider-animated.php:353
+#: widgets/slider-image-carousel.php:382
+msgid "Pagination & Navigation"
+msgstr ""
+
+#: widgets/gallery-proofing.php:41
+msgid "Proofing Gallery"
+msgstr ""
+
+#: widgets/gallery-proofing.php:310
+msgid "ID Color"
+msgstr ""
+
+#: widgets/gallery-proofing.php:323
+msgid "ID Typography"
+msgstr ""
+
+#: widgets/gallery-proofing.php:331 widgets/music-player.php:318
+#: widgets/search-form.php:280 widgets/service-grid.php:313
+msgid "Icon Color"
+msgstr ""
+
+#: widgets/gallery-proofing.php:345 widgets/portfolio-3d-overlay.php:155
+#: widgets/portfolio-3d-overlay.php:162 widgets/portfolio-3d-overlay.php:417
+#: widgets/portfolio-classic.php:155 widgets/portfolio-classic.php:162
+#: widgets/portfolio-classic.php:459 widgets/portfolio-contain.php:155
+#: widgets/portfolio-contain.php:162 widgets/portfolio-contain.php:415
+#: widgets/portfolio-grid-overlay.php:155
+#: widgets/portfolio-grid-overlay.php:162
+#: widgets/portfolio-grid-overlay.php:408 widgets/portfolio-grid.php:155
+#: widgets/portfolio-grid.php:162 widgets/portfolio-grid.php:405
+#: widgets/portfolio-masonry-grid.php:171
+#: widgets/portfolio-masonry-grid.php:383 widgets/portfolio-masonry.php:180
+#: widgets/portfolio-masonry.php:395 widgets/video-grid.php:204
+#: widgets/video-grid.php:374
+msgid "Filterable"
+msgstr ""
+
+#: widgets/gallery-proofing.php:381 widgets/portfolio-3d-overlay.php:453
+#: widgets/portfolio-classic.php:495 widgets/portfolio-contain.php:451
+#: widgets/portfolio-grid-overlay.php:444 widgets/portfolio-grid.php:441
+#: widgets/portfolio-masonry-grid.php:419 widgets/portfolio-masonry.php:431
+#: widgets/video-grid.php:410
+msgid "Filterable Title Color"
+msgstr ""
+
+#: widgets/gallery-proofing.php:394 widgets/portfolio-3d-overlay.php:466
+#: widgets/portfolio-classic.php:508 widgets/portfolio-contain.php:464
+#: widgets/portfolio-grid-overlay.php:457 widgets/portfolio-grid.php:454
+#: widgets/portfolio-masonry-grid.php:432 widgets/portfolio-masonry.php:444
+#: widgets/video-grid.php:422
+msgid "Filterable Title Hover Color"
+msgstr ""
+
+#: widgets/gallery-proofing.php:407 widgets/portfolio-3d-overlay.php:479
+#: widgets/portfolio-classic.php:521 widgets/portfolio-contain.php:477
+#: widgets/portfolio-grid-overlay.php:470 widgets/portfolio-grid.php:467
+#: widgets/portfolio-masonry-grid.php:445 widgets/portfolio-masonry.php:457
+#: widgets/video-grid.php:435
+msgid "Filterable Title Active Color"
+msgstr ""
+
+#: widgets/gallery-proofing.php:421 widgets/portfolio-3d-overlay.php:493
+#: widgets/portfolio-classic.php:535 widgets/portfolio-contain.php:491
+#: widgets/portfolio-grid-overlay.php:484 widgets/portfolio-grid.php:481
+#: widgets/portfolio-masonry-grid.php:459 widgets/portfolio-masonry.php:471
+#: widgets/video-grid.php:449
+msgid "Filterable Title Typography"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:42
+msgid "Horizontal Timeline"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:118 widgets/portfolio-timeline.php:126
+#: widgets/woocommerce-grid.php:192
+msgid "Date"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:120 widgets/portfolio-timeline.php:128
+msgid "2018"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:130 widgets/portfolio-timeline.php:138
+msgid "Display Date Format"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:134 widgets/portfolio-timeline.php:142
+msgid "Year Only"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:135 widgets/portfolio-timeline.php:143
+msgid "Month Only"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:137 widgets/portfolio-timeline.php:145
+msgid "Month & Year"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:138 widgets/portfolio-timeline.php:146
+msgid "Date & Month and Year"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:186 widgets/portfolio-timeline.php:202
+msgid "Timeline Spacing"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:216 widgets/portfolio-timeline.php:255
+#: widgets/slider-horizontal.php:380 widgets/slider-split-carousel.php:246
+#: widgets/timeline.php:229
+msgid "Title font Color"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:248 widgets/portfolio-timeline.php:287
+#: widgets/slider-split-carousel.php:278
+msgid "Sub Title font Color"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:280
+#: widgets/portfolio-timeline-vertical.php:361
+#: widgets/portfolio-timeline.php:319 widgets/slider-horizontal.php:444
+#: widgets/slider-split-carousel.php:310 widgets/timeline.php:261
+msgid "Content font Color"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:293
+#: widgets/portfolio-timeline-vertical.php:374
+#: widgets/portfolio-timeline.php:332 widgets/slider-horizontal.php:457
+#: widgets/slider-split-carousel.php:323 widgets/timeline.php:274
+msgid "Content Typography"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:326
+#: widgets/portfolio-timeline-vertical.php:405
+#: widgets/portfolio-timeline.php:404
+msgid "Navigation Active Color"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:344
+msgid "Navigation Label Color"
+msgstr ""
+
+#: widgets/horizontal-timeline.php:357
+msgid "Navigation Label Typography"
+msgstr ""
+
+#: widgets/marquee-menu-effect.php:42
+msgid "Marquee Menu Effect"
+msgstr ""
+
+#: widgets/marquee-menu-effect.php:191
+msgid "Marquee Text Opacity"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:42
+msgid "Mouse Driven Vertical Carousel"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:111
+msgid "Header"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:119
+msgid "Sub Header"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:158 widgets/pricing-table.php:160
+#: widgets/slider-animated-frame.php:150 widgets/slider-animated.php:150
+#: widgets/slider-fade-up.php:150 widgets/slider-image-carousel.php:158
+#: widgets/slider-motion-reveal.php:150
+#: widgets/slider-synchronized-carousel.php:142
+msgid "Button Link URL"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:210
+msgid "Overlay Background Color"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:224
+msgid "Header & Sub Header"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:233
+msgid "Header Color"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:246
+msgid "Header Typography"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:254
+msgid "Sub Header Color"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:267
+msgid "Sub Header Typography"
+msgstr ""
+
+#: widgets/mouse-driven-vertical-carousel.php:275
+msgid "Header Width"
+msgstr ""
+
+#: widgets/music-player.php:41
+msgid "Music Player"
+msgstr ""
+
+#: widgets/music-player.php:117
+msgid "Poster"
+msgstr ""
+
+#: widgets/music-player.php:125
+msgid "Audio"
+msgstr ""
+
+#: widgets/music-player.php:126
+msgid "Enter audio file URL in mp3 format for this item (optional)"
+msgstr ""
+
+#: widgets/music-player.php:213
+msgid "Shadow"
+msgstr ""
+
+#: widgets/music-player.php:287 widgets/search.php:111
+#: widgets/service-grid.php:125 widgets/service-grid.php:282
+msgid "Icon"
+msgstr ""
+
+#: widgets/music-player.php:296 widgets/search-form.php:158
+msgid "Icon Size"
+msgstr ""
+
+#: widgets/music-player.php:333
+msgid "Timer Color"
+msgstr ""
+
+#: widgets/navigation-menu.php:42
+msgid "Theme Navigation Menu"
+msgstr ""
+
+#: widgets/navigation-menu.php:104
+msgid "Parent Menu"
+msgstr ""
+
+#: widgets/navigation-menu.php:111
+msgid "Navigation Menu"
+msgstr ""
+
+#: widgets/navigation-menu.php:121
+msgid "Hover Style"
+msgstr ""
+
+#: widgets/navigation-menu.php:144
+msgid "Arrow Line Height"
+msgstr ""
+
+#: widgets/navigation-menu.php:213
+msgid "Sub Menu"
+msgstr ""
+
+#: widgets/navigation-menu.php:229
+msgid "Padding"
+msgstr ""
+
+#: widgets/navigation-menu.php:314
+msgid "Parent Menu Colors"
+msgstr ""
+
+#: widgets/navigation-menu.php:323 widgets/navigation-menu.php:406
+#: widgets/search-form.php:232
+msgid "Font Color"
+msgstr ""
+
+#: widgets/navigation-menu.php:335 widgets/navigation-menu.php:418
+msgid "Hover Font Color"
+msgstr ""
+
+#: widgets/navigation-menu.php:347 widgets/navigation-menu.php:430
+msgid "Hover Border Color"
+msgstr ""
+
+#: widgets/navigation-menu.php:359 widgets/navigation-menu.php:442
+msgid "Active Font Color"
+msgstr ""
+
+#: widgets/navigation-menu.php:371 widgets/navigation-menu.php:454
+msgid "Active Border Color"
+msgstr ""
+
+#: widgets/navigation-menu.php:385
+msgid "Sub Menu Colors"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:41
+msgid "Portfolio 3D Overlay"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:124 widgets/portfolio-carousel.php:125
+#: widgets/portfolio-classic.php:124 widgets/portfolio-contain.php:124
+#: widgets/portfolio-coverflow.php:124 widgets/portfolio-grid-overlay.php:124
+#: widgets/portfolio-grid.php:124 widgets/portfolio-masonry-grid.php:124
+#: widgets/portfolio-masonry.php:124
+msgid "Default WordPress Order"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:135 widgets/portfolio-carousel.php:136
+#: widgets/portfolio-classic.php:135 widgets/portfolio-contain.php:135
+#: widgets/portfolio-coverflow.php:135 widgets/portfolio-grid-overlay.php:135
+#: widgets/portfolio-grid.php:135 widgets/portfolio-masonry-grid.php:135
+#: widgets/portfolio-masonry.php:135 widgets/woocommerce-grid.php:168
+msgid "Items"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:174 widgets/portfolio-classic.php:174
+#: widgets/portfolio-contain.php:174 widgets/portfolio-grid-overlay.php:174
+#: widgets/portfolio-grid.php:174 widgets/portfolio-masonry-grid.php:183
+#: widgets/portfolio-masonry.php:192
+msgid "Excluded Categories for fitlerable"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:223 widgets/portfolio-classic.php:223
+#: widgets/portfolio-contain.php:223 widgets/portfolio-grid-overlay.php:223
+#: widgets/portfolio-grid.php:223
+msgid "Grid Margin Bottom"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:289
+msgid "Hover State Box Shadow"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:358 widgets/portfolio-grid-overlay.php:349
+#: widgets/team-grid.php:283 widgets/video-grid.php:291
+msgid "Title Border Color"
+msgstr ""
+
+#: widgets/portfolio-3d-overlay.php:374 widgets/portfolio-carousel.php:346
+#: widgets/portfolio-classic.php:381 widgets/portfolio-grid-overlay.php:365
+#: widgets/portfolio-grid.php:362
+msgid "Hover Background Overlay"
+msgstr ""
+
+#: widgets/portfolio-carousel.php:42
+msgid "Portfolio Carousel"
+msgstr ""
+
+#: widgets/portfolio-carousel.php:333 widgets/portfolio-grid.php:349
+#: widgets/portfolio-masonry-grid.php:325
+msgid "Title Line Break Color"
+msgstr ""
+
+#: widgets/portfolio-carousel.php:375
+msgid "SubTitle Color"
+msgstr ""
+
+#: widgets/portfolio-classic.php:41
+msgid "Portfolio Classic"
+msgstr ""
+
+#: widgets/portfolio-classic.php:390
+msgid "Hover Icon"
+msgstr ""
+
+#: widgets/portfolio-classic.php:402
+msgid "Hover Icon Size"
+msgstr ""
+
+#: widgets/portfolio-contain.php:41
+msgid "Portfolio Contain"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:41
+msgid "Portfolio Coverflow"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:153
+msgid "Width (in px)"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:200
+msgid "Initial Slide"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:220
+msgid "Slide Shadow"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:330
+msgid "Link Label"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:332 widgets/portfolio-coverflow.php:333
+msgid "Learn More"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:341
+msgid "Link Label Typography"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:361
+msgid "Link Background Color"
+msgstr ""
+
+#: widgets/portfolio-coverflow.php:386
+msgid "Link Active Color"
+msgstr ""
+
+#: widgets/portfolio-grid-overlay.php:41
+msgid "Portfolio Grid Overlay"
+msgstr ""
+
+#: widgets/portfolio-grid.php:41
+msgid "Portfolio Grid"
+msgstr ""
+
+#: widgets/portfolio-masonry-grid.php:41
+msgid "Portfolio Masonry Grid"
+msgstr ""
+
+#: widgets/portfolio-masonry-grid.php:337
+msgid "Title Background Overlay Color"
+msgstr ""
+
+#: widgets/portfolio-masonry.php:41
+msgid "Portfolio Masonry"
+msgstr ""
+
+#: widgets/portfolio-masonry.php:322
+msgid "Title Background Color"
+msgstr ""
+
+#: widgets/portfolio-timeline-vertical.php:41
+msgid "Slider Timeline Vertical"
+msgstr ""
+
+#: widgets/portfolio-timeline-vertical.php:117
+msgid "Label"
+msgstr ""
+
+#: widgets/portfolio-timeline-vertical.php:296 widgets/slider-animated.php:229
+#: widgets/slider-parallax.php:331 widgets/slider-zoom.php:252
+msgid "Title Width (in %)"
+msgstr ""
+
+#: widgets/portfolio-timeline-vertical.php:393
+msgid "Navigation Line Color"
+msgstr ""
+
+#: widgets/portfolio-timeline-vertical.php:420
+msgid "Label Typography"
+msgstr ""
+
+#: widgets/portfolio-timeline.php:42
+msgid "Slider Timeline Horizontal"
+msgstr ""
+
+#: widgets/pricing-table.php:41
+msgid "Pricing Table"
+msgstr ""
+
+#: widgets/pricing-table.php:125
+msgid "Price/Month"
+msgstr ""
+
+#: widgets/pricing-table.php:134
+msgid "Price/Year"
+msgstr ""
+
+#: widgets/pricing-table.php:137
+msgid "$99"
+msgstr ""
+
+#: widgets/pricing-table.php:143 widgets/pricing-table.php:490
+msgid "Features"
+msgstr ""
+
+#: widgets/pricing-table.php:144
+msgid "Enter each feature seperate by enter (new line)"
+msgstr ""
+
+#: widgets/pricing-table.php:152 widgets/slider-animated-frame.php:142
+#: widgets/slider-animated.php:142 widgets/slider-fade-up.php:142
+#: widgets/slider-image-carousel.php:150 widgets/slider-motion-reveal.php:142
+#: widgets/slider-synchronized-carousel.php:134
+msgid "Button Title"
+msgstr ""
+
+#: widgets/pricing-table.php:168
+msgid "Mark as Featured Plan"
+msgstr ""
+
+#: widgets/pricing-table.php:180
+msgid "Plans"
+msgstr ""
+
+#: widgets/pricing-table.php:214
+msgid "Price Switching"
+msgstr ""
+
+#: widgets/pricing-table.php:257
+msgid "Plan"
+msgstr ""
+
+#: widgets/pricing-table.php:266
+msgid "Plan Content Padding"
+msgstr ""
+
+#: widgets/pricing-table.php:289
+msgid "Plan Background Color"
+msgstr ""
+
+#: widgets/pricing-table.php:301
+msgid "Plan Border Color"
+msgstr ""
+
+#: widgets/pricing-table.php:314
+msgid "Plan Hover Background Color"
+msgstr ""
+
+#: widgets/pricing-table.php:326
+msgid "Plan Hover Border Color"
+msgstr ""
+
+#: widgets/pricing-table.php:339
+msgid "Featured Plan Background Color"
+msgstr ""
+
+#: widgets/pricing-table.php:351
+msgid "Featured Plan Border Color"
+msgstr ""
+
+#: widgets/pricing-table.php:387
+msgid "Title Hover Color"
+msgstr ""
+
+#: widgets/pricing-table.php:399
+msgid "Featured Plan Title Color"
+msgstr ""
+
+#: widgets/pricing-table.php:444
+msgid "Price Hover Color"
+msgstr ""
+
+#: widgets/pricing-table.php:456
+msgid "Featured Plan Price Color"
+msgstr ""
+
+#: widgets/pricing-table.php:480
+msgid "Price per Typography"
+msgstr ""
+
+#: widgets/pricing-table.php:499
+msgid "Features Color"
+msgstr ""
+
+#: widgets/pricing-table.php:511
+msgid "Check Icon Color"
+msgstr ""
+
+#: widgets/pricing-table.php:523
+msgid "Features Hover Color"
+msgstr ""
+
+#: widgets/pricing-table.php:535
+msgid "Featured Plan Features Color"
+msgstr ""
+
+#: widgets/pricing-table.php:548
+msgid "Features Typography"
+msgstr ""
+
+#: widgets/pricing-table.php:558 widgets/service-carousel.php:388
+#: widgets/slider-animated-frame.php:250 widgets/slider-parallax.php:409
+#: widgets/slider-room.php:253 widgets/woocommerce-grid.php:354
+msgid "Button"
+msgstr ""
+
+#: widgets/pricing-table.php:567 widgets/service-carousel.php:409
+#: widgets/slider-animated-frame.php:271
+#: widgets/slider-glitch-slideshow.php:309 widgets/slider-parallax.php:442
+#: widgets/slider-room.php:262 widgets/woocommerce-grid.php:387
+msgid "Button Font Color"
+msgstr ""
+
+#: widgets/pricing-table.php:579 widgets/service-carousel.php:397
+#: widgets/slider-animated-frame.php:259
+#: widgets/slider-glitch-slideshow.php:285 widgets/slider-parallax.php:418
+#: widgets/woocommerce-grid.php:363
+msgid "Button Background Color"
+msgstr ""
+
+#: widgets/pricing-table.php:591 widgets/slider-animated-frame.php:283
+#: widgets/slider-glitch-slideshow.php:297 widgets/slider-parallax.php:430
+#: widgets/slider-room.php:286 widgets/woocommerce-grid.php:375
+msgid "Button Border Color"
+msgstr ""
+
+#: widgets/pricing-table.php:603 widgets/service-carousel.php:433
+#: widgets/slider-animated-frame.php:307
+#: widgets/slider-glitch-slideshow.php:345 widgets/slider-parallax.php:478
+#: widgets/slider-room.php:310 widgets/woocommerce-grid.php:423
+msgid "Button Hover Font Color"
+msgstr ""
+
+#: widgets/pricing-table.php:615 widgets/service-carousel.php:421
+#: widgets/slider-animated-frame.php:295
+#: widgets/slider-glitch-slideshow.php:321 widgets/slider-parallax.php:454
+#: widgets/slider-room.php:298 widgets/woocommerce-grid.php:399
+msgid "Button Hover Background Color"
+msgstr ""
+
+#: widgets/pricing-table.php:627 widgets/slider-animated-frame.php:319
+#: widgets/slider-glitch-slideshow.php:333 widgets/slider-parallax.php:466
+#: widgets/slider-room.php:322 widgets/woocommerce-grid.php:411
+msgid "Button Hover Border Color"
+msgstr ""
+
+#: widgets/pricing-table.php:650
+msgid "Switching"
+msgstr ""
+
+#: widgets/pricing-table.php:659
+msgid "Switching Button Color"
+msgstr ""
+
+#: widgets/pricing-table.php:668
+msgid "Switching Background Color"
+msgstr ""
+
+#: widgets/pricing-table.php:677
+msgid "Switching Font Color"
+msgstr ""
+
+#: widgets/search-form.php:42
+msgid "Search Form"
+msgstr ""
+
+#: widgets/search-form.php:111 widgets/slider-diagonal.php:172
+#: widgets/slider-multi-layouts.php:205 widgets/slider-property-clip.php:147
+#: widgets/slider-slice.php:159
+msgid "Width"
+msgstr ""
+
+#: widgets/search-form.php:190 widgets/search.php:178
+msgid "Placeholder Text"
+msgstr ""
+
+#: widgets/search-form.php:192 widgets/search.php:180
+msgid "Search for anything"
+msgstr ""
+
+#: widgets/search-form.php:201 widgets/search-form.php:208
+#: widgets/search.php:212 widgets/search.php:219
+msgid "Auto Complete"
+msgstr ""
+
+#: widgets/search-form.php:223 widgets/search.php:265
+msgid "Styles"
+msgstr ""
+
+#: widgets/search-form.php:244
+msgid "Placeholder Font Color"
+msgstr ""
+
+#: widgets/search-form.php:256
+msgid "Search Input Background Color"
+msgstr ""
+
+#: widgets/search-form.php:268 widgets/search.php:334
+msgid "Search Input Border Color"
+msgstr ""
+
+#: widgets/search-form.php:293
+msgid "Search Input Shadow"
+msgstr ""
+
+#: widgets/search-form.php:301
+msgid "Search Input Border Radius"
+msgstr ""
+
+#: widgets/search-form.php:326
+msgid "Hover Styles"
+msgstr ""
+
+#: widgets/search-form.php:335
+msgid "Font Hover Color"
+msgstr ""
+
+#: widgets/search-form.php:347
+msgid "Placeholder Hover Font Color"
+msgstr ""
+
+#: widgets/search-form.php:359
+msgid "Search Input Hover Background Color"
+msgstr ""
+
+#: widgets/search-form.php:371
+msgid "Search Input Hover Border Color"
+msgstr ""
+
+#: widgets/search-form.php:383
+msgid "Icon Hover Color"
+msgstr ""
+
+#: widgets/search-form.php:396
+msgid "Search Input Hover Shadow"
+msgstr ""
+
+#: widgets/search-form.php:406 widgets/search.php:360
+msgid "Auto Complete Styles"
+msgstr ""
+
+#: widgets/search-form.php:415 widgets/search.php:369
+msgid "Auto Complete Font Color"
+msgstr ""
+
+#: widgets/search-form.php:427 widgets/search.php:381
+msgid "Auto Complete Background Color"
+msgstr ""
+
+#: widgets/search-form.php:439
+msgid "Auto Complete Border Color"
+msgstr ""
+
+#: widgets/search-form.php:451 widgets/search.php:393
+msgid "Auto Complete Hover Font Color"
+msgstr ""
+
+#: widgets/search-form.php:463 widgets/search.php:405
+msgid "Auto Complete Hover Background Color"
+msgstr ""
+
+#: widgets/search-form.php:476
+msgid "Auto Complete Shadow"
+msgstr ""
+
+#: widgets/search.php:42
+msgid "Search Bar"
+msgstr ""
+
+#: widgets/search.php:123
+msgid "Button Icon Size"
+msgstr ""
+
+#: widgets/search.php:146
+msgid "Search Input Width"
+msgstr ""
+
+#: widgets/search.php:187
+msgid "Search Icon Size"
+msgstr ""
+
+#: widgets/search.php:231
+msgid "Auto Complete Width"
+msgstr ""
+
+#: widgets/search.php:255
+msgid "Results Typography"
+msgstr ""
+
+#: widgets/search.php:274
+msgid "Button Icon Color"
+msgstr ""
+
+#: widgets/search.php:286
+msgid "Button Icon Hover Color"
+msgstr ""
+
+#: widgets/search.php:298
+msgid "Search Background Color"
+msgstr ""
+
+#: widgets/search.php:310
+msgid "Input Font Color"
+msgstr ""
+
+#: widgets/search.php:322
+msgid "Input Placeholder Font Color"
+msgstr ""
+
+#: widgets/search.php:346
+msgid "Search Icon Color"
+msgstr ""
+
+#: widgets/search.php:449
+msgid "Default Search Page"
+msgstr ""
+
+#: widgets/service-carousel.php:42
+msgid "Service Carousel"
+msgstr ""
+
+#: widgets/service-carousel.php:118 widgets/service-grid.php:117
+msgid "Featured Image"
+msgstr ""
+
+#: widgets/service-carousel.php:159
+msgid "Services"
+msgstr ""
+
+#: widgets/service-grid.php:41
+msgid "Service Grid"
+msgstr ""
+
+#: widgets/service-grid.php:196
+msgid "Grid Height (in px)"
+msgstr ""
+
+#: widgets/service-grid.php:242
+msgid "Hover Background"
+msgstr ""
+
+#: widgets/service-grid.php:291
+msgid "Icon Size (in px)"
+msgstr ""
+
+#: widgets/slider-animated-frame.php:42
+msgid "Animated Frame Slider"
+msgstr ""
+
+#: widgets/slider-animated-frame.php:175 widgets/slider-slice.php:213
+#: widgets/slider-velo.php:211
+msgid "Frame Color"
+msgstr ""
+
+#: widgets/slider-animated.php:42
+msgid "Animated Slider"
+msgstr ""
+
+#: widgets/slider-animated.php:283
+msgid "Description Width (in %)"
+msgstr ""
+
+#: widgets/slider-clip-path.php:42
+msgid "Fullscreen Clip Path Slider"
+msgstr ""
+
+#: widgets/slider-clip-path.php:260
+msgid "Navigation Arrow Color"
+msgstr ""
+
+#: widgets/slider-diagonal.php:42
+msgid "Diagonal Slider"
+msgstr ""
+
+#: widgets/slider-diagonal.php:118
+msgid "Image (Maximum of 3)"
+msgstr ""
+
+#: widgets/slider-diagonal.php:226 widgets/slider-multi-layouts.php:256
+msgid "Images Opacity"
+msgstr ""
+
+#: widgets/slider-fade-up.php:42
+msgid "Fade Up Slider"
+msgstr ""
+
+#: widgets/slider-fade-up.php:184
+msgid "Content Height"
+msgstr ""
+
+#: widgets/slider-fade-up.php:212 widgets/slider-glitch-slideshow.php:198
+msgid "Image Width"
+msgstr ""
+
+#: widgets/slider-fade-up.php:288
+msgid "Content Margin Top"
+msgstr ""
+
+#: widgets/slider-fade-up.php:348 widgets/slider-slice.php:248
+msgid "Title Width"
+msgstr ""
+
+#: widgets/slider-fade-up.php:382
+msgid "Description Width"
+msgstr ""
+
+#: widgets/slider-fade-up.php:481
+msgid "Navigation Font Size"
+msgstr ""
+
+#: widgets/slider-flip.php:42
+msgid "Flip Slider"
+msgstr ""
+
+#: widgets/slider-flip.php:175
+msgid "Slide Width"
+msgstr ""
+
+#: widgets/slider-flip.php:202
+msgid "Slide Height"
+msgstr ""
+
+#: widgets/slider-glitch-slideshow.php:42
+msgid "Glitch Slideshow"
+msgstr ""
+
+#: widgets/slider-horizontal.php:42
+msgid "Horizontal Slider"
+msgstr ""
+
+#: widgets/slider-horizontal.php:118
+msgid "Images (max. 3)"
+msgstr ""
+
+#: widgets/slider-horizontal.php:225
+msgid "Content Width (in %)"
+msgstr ""
+
+#: widgets/slider-horizontal.php:256
+msgid "Content Margin Top (in px)"
+msgstr ""
+
+#: widgets/slider-horizontal.php:278 widgets/slider-image-carousel.php:205
+#: widgets/testimonial-slider.php:209
+msgid "Content Padding (in px)"
+msgstr ""
+
+#: widgets/slider-horizontal.php:465 widgets/slider-split-carousel.php:331
+msgid "Link font Color"
+msgstr ""
+
+#: widgets/slider-image-carousel.php:42
+msgid "Image Carousel Slider"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:42
+msgid "Motion Reveal Slider"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:197
+msgid "Image Width (in px)"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:219
+msgid "Previous Button Title"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:228
+msgid "Next Button Title"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:271
+msgid "Preview Title"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:280
+msgid "Preview Title Color"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:293
+msgid "Preview Title Typography"
+msgstr ""
+
+#: widgets/slider-motion-reveal.php:358 widgets/slider-popout.php:309
+msgid "Navigation Typography"
+msgstr ""
+
+#: widgets/slider-multi-layouts.php:42
+msgid "Multi Layouts Slider"
+msgstr ""
+
+#: widgets/slider-parallax.php:42
+msgid "Parallax Slider"
+msgstr ""
+
+#: widgets/slider-parallax.php:353 widgets/slider-zoom.php:275
+msgid "Title Margin Top (in px)"
+msgstr ""
+
+#: widgets/slider-parallax.php:499 widgets/slider-property-clip.php:341
+#: widgets/slider-transitions.php:314 widgets/slider-zoom.php:418
+msgid "Pagination Background Color"
+msgstr ""
+
+#: widgets/slider-popout.php:42
+msgid "Fullscreen Popout Slider"
+msgstr ""
+
+#: widgets/slider-property-clip.php:42
+msgid "Property Clip Slider"
+msgstr ""
+
+#: widgets/slider-property-clip.php:134
+msgid "Image Alignment"
+msgstr ""
+
+#: widgets/slider-property-clip.php:213
+msgid "Default description"
+msgstr ""
+
+#: widgets/slider-property-clip.php:231 widgets/slider-zoom.php:394
+msgid "Content Background"
+msgstr ""
+
+#: widgets/slider-room.php:42
+msgid "Fullscreen 3D Room Slider"
+msgstr ""
+
+#: widgets/slider-room.php:118
+msgid "Image (max. 8)"
+msgstr ""
+
+#: widgets/slider-room.php:175
+msgid "Background overlay Color"
+msgstr ""
+
+#: widgets/slider-room.php:274
+msgid "Button background Color"
+msgstr ""
+
+#: widgets/slider-slice.php:42
+msgid "Slice Slider"
+msgstr ""
+
+#: widgets/slider-slice.php:304
+msgid "Pagination Typography"
+msgstr ""
+
+#: widgets/slider-split-carousel.php:42
+msgid "Split Carousel Slider"
+msgstr ""
+
+#: widgets/slider-split-slick.php:42
+msgid "Fullscreen Split Slick Slider"
+msgstr ""
+
+#: widgets/slider-split-slick.php:194
+msgid "Title Letter Spacing (in px)"
+msgstr ""
+
+#: widgets/slider-synchronized-carousel.php:42
+msgid "Synchronized Carousel Slider"
+msgstr ""
+
+#: widgets/slider-synchronized-carousel.php:192
+msgid "Number"
+msgstr ""
+
+#: widgets/slider-synchronized-carousel.php:201
+msgid "Number Color"
+msgstr ""
+
+#: widgets/slider-synchronized-carousel.php:214
+msgid "Number Typography"
+msgstr ""
+
+#: widgets/slider-transitions.php:42
+msgid "Fullscreen Transitions Slider"
+msgstr ""
+
+#: widgets/slider-transitions.php:118
+msgid "Image Left"
+msgstr ""
+
+#: widgets/slider-transitions.php:126
+msgid "Image Right"
+msgstr ""
+
+#: widgets/slider-velo.php:42
+msgid "Fullscreen Velo Slider"
+msgstr ""
+
+#: widgets/slider-velo.php:175
+msgid "Expand Image by Default"
+msgstr ""
+
+#: widgets/slider-velo.php:199
+msgid "Background Overlay Color"
+msgstr ""
+
+#: widgets/slider-vertical-parallax.php:42
+msgid "Fullscreen Vertical Parallax Slider"
+msgstr ""
+
+#: widgets/slider-zoom.php:42
+msgid "Zoom Slider"
+msgstr ""
+
+#: widgets/slider-zoom.php:385
+msgid "Background"
+msgstr ""
+
+#: widgets/slider-zoom.php:406
+msgid "Overlay Background"
+msgstr ""
+
+#: widgets/team-carousel.php:42
+msgid "Team Carousel"
+msgstr ""
+
+#: widgets/team-carousel.php:118 widgets/team-grid.php:117
+msgid "Profile Image"
+msgstr ""
+
+#: widgets/team-carousel.php:126 widgets/team-grid.php:125
+#: widgets/team-grid.php:260
+msgid "Full Name"
+msgstr ""
+
+#: widgets/team-carousel.php:134 widgets/team-grid.php:133
+#: widgets/team-grid.php:336
+msgid "Job Title"
+msgstr ""
+
+#: widgets/team-carousel.php:159 widgets/team-grid.php:158
+msgid "Team Member"
+msgstr ""
+
+#: widgets/team-grid.php:41
+msgid "Team Grid"
+msgstr ""
+
+#: widgets/team-grid.php:211
+msgid "Original Dimension"
+msgstr ""
+
+#: widgets/team-grid.php:269 widgets/team-grid.php:345
+#: widgets/team-grid.php:377
+msgid "Color"
+msgstr ""
+
+#: widgets/testimonial-card.php:42
+msgid "Testimonial Card"
+msgstr ""
+
+#: widgets/testimonial-card.php:142 widgets/testimonial-card.php:279
+#: widgets/testimonial-slider.php:134 widgets/testimonial-slider.php:277
+msgid "Client Name"
+msgstr ""
+
+#: widgets/testimonial-card.php:151 widgets/testimonial-slider.php:151
+msgid "Testimonials"
+msgstr ""
+
+#: widgets/testimonial-card.php:212 widgets/testimonial-slider.php:200
+msgid "Card"
+msgstr ""
+
+#: widgets/testimonial-card.php:221 widgets/testimonial-slider.php:231
+msgid "Card Background Color"
+msgstr ""
+
+#: widgets/testimonial-card.php:233
+msgid "Card Border Color"
+msgstr ""
+
+#: widgets/testimonial-card.php:288 widgets/testimonial-slider.php:286
+msgid "Client Name Color"
+msgstr ""
+
+#: widgets/testimonial-card.php:301 widgets/testimonial-slider.php:299
+msgid "Name Typography"
+msgstr ""
+
+#: widgets/testimonial-slider.php:42
+msgid "Testimonial Slider"
+msgstr ""
+
+#: widgets/testimonial-slider.php:142 widgets/testimonial-slider.php:309
+msgid "Client Position"
+msgstr ""
+
+#: widgets/testimonial-slider.php:318
+msgid "Client Position Color"
+msgstr ""
+
+#: widgets/testimonial-slider.php:331
+msgid "Position Typography"
+msgstr ""
+
+#: widgets/testimonial-slider.php:407
+msgid "Navigation Hover Background Color"
+msgstr ""
+
+#: widgets/testimonial-slider.php:419
+msgid "Navigation Hover Color"
+msgstr ""
+
+#: widgets/testimonial-slider.php:431
+msgid "Navigation Position"
+msgstr ""
+
+#: widgets/timeline.php:39
+msgid "Timeline"
+msgstr ""
+
+#: widgets/timeline.php:184
+msgid "General"
+msgstr ""
+
+#: widgets/timeline.php:205
+msgid "Bullet Background Color"
+msgstr ""
+
+#: widgets/video-grid.php:41
+msgid "Video Grid"
+msgstr ""
+
+#: widgets/video-grid.php:125
+msgid "Youtube Video ID"
+msgstr ""
+
+#: widgets/video-grid.php:127
+msgid "Enter Youtube video ID. You can get it from Youtube video URL ex. 7F37r50VUTQ"
+msgstr ""
+
+#: widgets/video-grid.php:151
+msgid "Enter tag for this item for filterable option (optional)"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:41
+msgid "Product Grid"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:120
+msgid "All Products"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:186
+msgid "Order By"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:191
+msgid "Popularity"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:193
+msgid "Product ID"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:195
+msgid "Rating"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:214
+msgid "Show On Sale Products only"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:319
+msgid "On Sale"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:328
+msgid "One Sale Background Color"
+msgstr ""
+
+#: widgets/woocommerce-grid.php:340
+msgid "One Sale Font Color"
+msgstr ""
+
+#, fuzzy
+#~ msgid "Add New Event"
+#~ msgstr "Add New Gallery"
+
+#, fuzzy
+#~ msgid "Add New Event Category"
+#~ msgstr "Add New Gallery"
+
+#~ msgid "Remove"
+#~ msgstr "Remove"
+
+#, fuzzy
+#~ msgid "Leave A Reply"
+#~ msgstr "Leave a Reply"
+
+#, fuzzy
+#~ msgid "Cancel"
+#~ msgstr "Leave a Reply"
+
+#, fuzzy
+#~ msgid "Cancel Reply"
+#~ msgstr "Leave a Reply"

@@ -1,0 +1,57 @@
+
+---Archivos descargados---
+Los archivos de importación para Demo 1 ¡han sido descargados correctamente!
+Tiempo de ejecución máximo inicial = 300
+Información de archivos:
+URL del sitio = http://silviatorner.com
+Archivo de datos = /home/forge/silviatorner.com/public/wp-content/themes/ashton/data/demos/demo1/demo.xml
+Archivo de widget = ¡no definido!
+Archivo del personalizador = /home/forge/silviatorner.com/public/wp-content/themes/ashton/data/demos/demo1/demo.dat
+Archivos de Redux:
+ ¡no definido!
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+------
+¡Nueva llamada AJAX!
+
+
+---Importación de los ajustes del personalizador---
+¡Importación de los ajustes del personalizador finalizado!
+
+---ocdi/after_import---
+
